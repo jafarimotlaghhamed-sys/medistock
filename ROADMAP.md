@@ -18,7 +18,7 @@
 - [x] Automatic saving
 - [x] Safe file replacement
 - [x] Basic file error handling
-- [ ] Automated testing
+- [ x] Automated testing
 
 ## Phase 2 - Database
 - [ ] SQL

@@ -64,9 +64,26 @@ Run the application:
     ├── PROJECT_LOG.md
     └── ROADMAP.md
 
+## Automated Testing
+
+MediStock includes 22 automated tests covering
+inventory operations, input validation, expiration
+calculations, CSV storage and file error handling.
+
+Install dependencies:
+
+    python -m pip install -r requirements.txt
+
+Run all tests:
+
+    python -m pytest -v
+
+Current test results: 22 passed.
+
+
+
 ## Future Development
 
-- Automated testing
 - SQL and SQLite integration
 - Batch management
 - FEFO inventory management

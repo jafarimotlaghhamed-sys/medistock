@@ -165,3 +165,30 @@ v0.1.0 - Initial CLI version
 - Implement FEFO stock management.
 - Develop a Django web application.
 
+
+## Session 03 - Automated Testing
+Date: 2026-12-07
+
+### Completed
+- Created Python virtual environment.
+- Installed and configured pytest.
+- Implemented 22 automated tests.
+- Tested medical item creation.
+- Tested stock and expiration calculations.
+- Tested inventory CRUD operations.
+- Tested duplicate ID prevention.
+- Tested CSV saving and loading.
+- Tested input validation.
+- Tested file error handling.
+- Recorded project dependencies.
+
+### Test Results
+22 passed, 0 failed.
+
+### Next Steps
+- Learn SQL fundamentals.
+- Design the MediStock database.
+- Integrate SQLite with Python.
+- Replace CSV storage with database storage.
+- Implement batch management.
+- Implement FEFO inventory management.
