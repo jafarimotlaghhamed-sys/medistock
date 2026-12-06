@@ -30,3 +30,26 @@
 
 ### Current Status
 Initial project setup completed.
+
+
+## Session 01 - Inventory Management
+
+### Completed
+- Implemented the interactive main menu.
+- Created the MedicalItem class.
+- Created the Inventory class.
+- Implemented item creation.
+- Implemented in-memory inventory storage.
+- Implemented item listing.
+- Successfully tested multiple items.
+
+### Current Limitations
+- Items are lost when the application closes.
+- Input validation is not implemented yet.
+- Duplicate item IDs are not prevented.
+
+### Next Steps
+- Search items by ID.
+- Update stock quantities.
+- Delete items.
+- Implement stock alerts.
