@@ -12,8 +12,13 @@
 - [x ] Search items
 - - [x] Low stock alerts
 - [x] Expiration date alerts
--[ ] Input validation
-- [ ] CSV storage
+-[x ] Input validation
+- [x ] CSV storage
+- [x] Automatic data loading
+- [x] Automatic saving
+- [x] Safe file replacement
+- [x] Basic file error handling
+- [ ] Automated testing
 
 ## Phase 2 - Database
 - [ ] SQL
