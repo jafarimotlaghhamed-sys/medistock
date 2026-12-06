@@ -1,3 +1,5 @@
+from medical_item import MedicalItem
+from inventory import Inventory
 def show_menu():
     print("\n" + "=" * 40)
     print("MEDISTOCK")
@@ -14,6 +16,8 @@ def show_menu():
 
 
 def main():
+    inventory = Inventory()
+
     while True:
         show_menu()
         choice = input("Enter your choice: ")
@@ -21,12 +25,28 @@ def main():
         if choice == "0":
             print("Goodbye!")
             break
-
         elif choice == "1":
-            print("Add medical item")
+            item_id = input("Enter item ID: ")
+            name = input("Enter item name: ")
+            category = input("Enter category: ")
+            quantity = int(input("Enter quantity: "))
+            min_stock = int(input("Enter minimum stock: "))
+            expiration_date = input("Enter expiration date: ")
 
+            item = MedicalItem(
+                item_id,
+                name,
+                category,
+                quantity,
+                min_stock,
+                expiration_date
+            )
+            inventory.add_item(item)
+            
+            print("\nMedical item created successfully!")
+            item.display_info()
         elif choice == "2":
-            print("Display all items")
+          inventory.display_all_items()
 
         elif choice == "3":
             print("Search item")

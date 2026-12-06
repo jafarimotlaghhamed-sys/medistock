@@ -2,11 +2,11 @@
 
 ## Phase 1 - Python CLI
 - [x] Project setup
-- [ ] Main menu
-- [ ] MedicalItem class
-- [ ] Inventory class
-- [ ] Add items
-- [ ] Display items
+- [ x] Main menu
+- [x ] MedicalItem class
+- [x ] Inventory class
+- [x ] Add items
+- [x ] Display items
 - [ ] Update items
 - [ ] Delete items
 - [ ] Search items
