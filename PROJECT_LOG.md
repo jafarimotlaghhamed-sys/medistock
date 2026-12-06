@@ -53,3 +53,52 @@ Initial project setup completed.
 - Update stock quantities.
 - Delete items.
 - Implement stock alerts.
+
+## Session 01 - Final Progress
+Date: 2026-12-06
+
+### Completed
+- Implemented the interactive CLI menu.
+- Created the MedicalItem class.
+- Created the Inventory class.
+- Implemented item registration.
+- Implemented inventory listing.
+- Implemented item search by ID.
+- Implemented stock quantity updates.
+- Implemented item deletion.
+- Manually tested the implemented features.
+
+### Current Project Structure
+- src/main.py: User interface and menu.
+- src/medical_item.py: Medical item model.
+- src/inventory.py: Inventory management logic.
+
+### Concepts Applied
+- Python functions
+- Classes and objects
+- Constructors and self
+- Lists and list methods
+- Loops and conditions
+- Return values
+- Module imports
+- Git branches and commits
+- GitHub pull requests
+
+### Known Limitations
+- Inventory data is stored only in memory.
+- Duplicate item IDs are allowed.
+- Negative quantities are not prevented.
+- Invalid numeric input can crash the application.
+- Expiration dates are not validated.
+- Stock and expiration alerts are not implemented.
+
+### Next Session
+- Implement low stock alerts.
+- Implement expiration date alerts.
+- Add input validation.
+- Prevent duplicate item IDs.
+- Start CSV-based persistent storage.
+
+### Status
+Core CLI inventory operations implemented.
+

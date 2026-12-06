@@ -7,9 +7,9 @@
 - [x ] Inventory class
 - [x ] Add items
 - [x ] Display items
-- [ ] Update items
-- [ ] Delete items
-- [ ] Search items
+- [x ] Update items
+- [x ] Delete items
+- [x ] Search items
 - [ ] Input validation
 - [ ] CSV storage
 
