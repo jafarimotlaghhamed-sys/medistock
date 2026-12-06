@@ -49,14 +49,34 @@ def main():
           inventory.display_all_items()
 
         elif choice == "3":
-            print("Search item")
+            item_id = input("Enter item ID to search: ")
 
+            item = inventory.search_item(item_id)
+
+            if item is not None:
+                print("\nItem found!")
+                item.display_info()
+
+            else:
+                print("Item not found.")
         elif choice == "4":
-            print("Update stock")
+            item_id = input("Enter item ID: ")
+            new_quantity = int(input("Enter new quantity: "))
+
+            if inventory.update_stock(item_id, new_quantity):
+                print("Stock updated successfully!")
+
+            else:
+                print("Item not found.")
 
         elif choice == "5":
-            print("Delete item")
+            item_id = input("Enter item ID to delete: ")
 
+            if inventory.delete_item(item_id):
+                print("Item deleted successfully!")
+
+            else:
+                print("Item not found.")
         elif choice == "6":
             print("Low stock alerts")
 
