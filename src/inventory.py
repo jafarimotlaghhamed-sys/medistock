@@ -37,3 +37,44 @@ class Inventory:
           return True
 
       return False
+  
+    def display_low_stock_items(self):
+      found = False
+
+      for item in self.items:
+          if item.is_low_stock():
+              item.display_info()
+              print("-" * 40)
+              found = True
+
+      if not found:
+          print("No low stock items found.")
+          
+    def display_expiration_alerts(self):
+        found = False
+
+        for item in self.items:
+            try:
+                days = item.days_until_expiration()
+
+                if days <= 30:
+                    item.display_info()
+
+                    if days < 0:
+                        print(f"Expired {-days} days ago!")
+
+                    elif days == 0:
+                        print("Expires today!")
+
+                    else:
+                        print(f"Expires in {days} days!")
+
+                    print("-" * 40)
+                    found = True
+
+            except ValueError:
+                print(f"Invalid expiration date for {item.name}")
+                found = True
+
+        if not found:
+            print("No expiration alerts found.")      

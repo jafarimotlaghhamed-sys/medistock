@@ -1,3 +1,4 @@
+from datetime import datetime
 class MedicalItem:
 
     def __init__(self, item_id, name, category,
@@ -16,3 +17,15 @@ class MedicalItem:
         print(f"Quantity: {self.quantity}")
         print(f"Minimum stock: {self.min_stock}")
         print(f"Expiration date: {self.expiration_date}")
+        
+    def is_low_stock(self):
+        return self.quantity <= self.min_stock
+  
+    def days_until_expiration(self):
+        expiration = datetime.strptime(
+        self.expiration_date, "%Y-%m-%d"
+        ).date()
+
+        today = datetime.today().date()
+
+        return (expiration - today).days

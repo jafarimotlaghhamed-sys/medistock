@@ -12,6 +12,7 @@ def show_menu():
     print("4. Update stock")
     print("5. Delete item")
     print("6. Low stock alerts")
+    print("7. Expiration date alerts")
     print("0. Exit")
 
 
@@ -78,8 +79,9 @@ def main():
             else:
                 print("Item not found.")
         elif choice == "6":
-            print("Low stock alerts")
-
+            inventory.display_low_stock_items()
+        elif choice == "7":
+            inventory.display_expiration_alerts()
         else:
             print("Invalid choice. Please try again.")
 

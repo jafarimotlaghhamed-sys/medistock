@@ -10,7 +10,9 @@
 - [x ] Update items
 - [x ] Delete items
 - [x ] Search items
-- [ ] Input validation
+- - [x] Low stock alerts
+- [x] Expiration date alerts
+-[ ] Input validation
 - [ ] CSV storage
 
 ## Phase 2 - Database

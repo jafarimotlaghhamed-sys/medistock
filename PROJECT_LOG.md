@@ -102,3 +102,24 @@ Date: 2026-12-06
 ### Status
 Core CLI inventory operations implemented.
 
+## Session 02 - Inventory Alerts
+
+### Completed
+- Implemented low stock detection.
+- Implemented expiration date calculation.
+- Added alerts for expired items.
+- Added alerts for items expiring within 30 days.
+- Added expiration alerts to the main menu.
+- Tested both alert features.
+
+### Concepts Applied
+- Boolean expressions
+- Date calculations with datetime
+- Exception handling
+- Conditional statements
+
+### Next Steps
+- Prevent duplicate item IDs.
+- Validate user input.
+- Implement CSV storage.
+
