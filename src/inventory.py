@@ -2,9 +2,14 @@ class Inventory:
 
     def __init__(self):
         self.items = []
-
+        
+        
     def add_item(self, item):
+        if self.search_item(item.item_id) is not None:
+            return False
+
         self.items.append(item)
+        return True
 
     def display_all_items(self):
         if not self.items:
@@ -78,3 +83,18 @@ class Inventory:
 
         if not found:
             print("No expiration alerts found.")      
+            
+    def update_item(self, item_id, name, category,
+                    quantity, min_stock, expiration_date):
+
+        item = self.search_item(item_id)
+
+        if item is not None:
+            item.name = name
+            item.category = category
+            item.quantity = quantity
+            item.min_stock = min_stock
+            item.expiration_date = expiration_date
+            return True
+
+        return False

@@ -123,3 +123,45 @@ Core CLI inventory operations implemented.
 - Validate user input.
 - Implement CSV storage.
 
+
+## Session 02 - CLI Completion
+Date: 2026-12-06
+
+### Completed
+- Low stock alerts.
+- Expiration date alerts.
+- Duplicate ID prevention.
+- User input validation.
+- Persistent CSV storage.
+- Automatic loading and saving.
+- Full item editing with optional fields.
+- Safe file replacement.
+- Basic file error handling.
+- Manual testing of CLI features.
+
+### Project Structure
+- src/main.py: Application interface.
+- src/medical_item.py: Medical item model.
+- src/inventory.py: Inventory management.
+- src/validators.py: Input validation.
+- src/storage.py: CSV storage.
+
+### Current Version
+v0.1.0 - Initial CLI version
+
+### Known Limitations
+- Single-user application.
+- No database integration.
+- No authentication.
+- No batch management.
+- Failed saves do not roll back memory changes.
+- Automated testing is pending.
+
+### Next Steps
+- Implement automated tests.
+- Learn SQL and SQLite.
+- Replace CSV storage with a database.
+- Implement batch management.
+- Implement FEFO stock management.
+- Develop a Django web application.
+

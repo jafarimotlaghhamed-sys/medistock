@@ -1,43 +1,88 @@
 # MediStock
 
-## About the Project
+Hospital Inventory Management System
 
-MediStock is a hospital inventory management system
-built with Python.
+## Overview
 
-The project aims to simplify the management of medical
-supplies, stock levels, and expiration dates.
+MediStock is a Python-based inventory management
+application designed to manage medical supplies
+and hospital inventory.
 
-## Planned Features
+The project is inspired by real-world challenges
+in healthcare inventory management.
 
-- Add, edit and delete medical supplies
-- Search and filter inventory items
-- Stock level management
+## Current Features
+
+- Register medical supplies and medications
+- Display and search inventory items
+- Edit item details and stock quantities
+- Delete inventory items
 - Low stock alerts
-- Expiration date tracking
-- Database integration
-- Web-based dashboard
-- Automated testing
+- Expiration date alerts
+- Duplicate ID prevention
+- User input validation
+- Persistent CSV storage
+- Automatic data loading and saving
+- Safe file replacement
+- Basic file error handling
 
 ## Technologies
 
 - Python
-- Git and GitHub
-- SQL (planned)
-- Django (planned)
-- HTML and CSS (planned)
-
-## Project Status
-
-Currently under development.
+- Object-oriented programming
+- CSV
+- Git
+- GitHub
+- Markdown
 
 ## Getting Started
 
+Clone the repository:
+
+    git clone https://github.com/jafarimotlaghhamed-sys/medistock.git
+
+Navigate to the project:
+
+    cd medistock
+
 Run the application:
 
-```bash
-python src/main.py
-```
+    python src/main.py
+
+## Project Structure
+
+    medistock/
+    ├── src/
+    │   ├── main.py
+    │   ├── medical_item.py
+    │   ├── inventory.py
+    │   ├── validators.py
+    │   └── storage.py
+    ├── data/
+    ├── tests/
+    ├── README.md
+    ├── PROJECT_LOG.md
+    └── ROADMAP.md
+
+## Future Development
+
+- Automated testing
+- SQL and SQLite integration
+- Batch management
+- FEFO inventory management
+- User authentication
+- Django web application
+- Interactive dashboard
+
+## Current Version
+
+v0.1.0 - Initial CLI version
+
+## Disclaimer
+
+This is an educational portfolio project.
+It is not intended for clinical or production use.
+Only fictional inventory data should be used.
 
 ## License
 
