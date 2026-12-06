@@ -1,0 +1,32 @@
+# MediStock - Development Roadmap
+
+## Phase 1 - Python CLI
+- [x] Project setup
+- [ ] Main menu
+- [ ] MedicalItem class
+- [ ] Inventory class
+- [ ] Add items
+- [ ] Display items
+- [ ] Update items
+- [ ] Delete items
+- [ ] Search items
+- [ ] Input validation
+- [ ] CSV storage
+
+## Phase 2 - Database
+- [ ] SQL
+- [ ] SQLite integration
+- [ ] Database design
+
+## Phase 3 - Web Application
+- [ ] Django
+- [ ] HTML and CSS
+- [ ] User authentication
+- [ ] Inventory dashboard
+
+## Phase 4 - Testing and Deployment
+- [ ] Automated tests
+- [ ] Error handling
+- [ ] Documentation
+- [ ] Deployment
+- [ ] Portfolio presentation
