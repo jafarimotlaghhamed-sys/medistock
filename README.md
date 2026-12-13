@@ -104,3 +104,60 @@ Only fictional inventory data should be used.
 ## License
 
 MIT License
+## Version 0.2.0 — SQLite Database Integration
+
+### New Features
+
+- SQLite database integration
+- Persistent inventory storage
+- CSV to SQLite data migration
+- SQL-based CRUD operations
+- SQL-based low stock alerts
+- SQL-based expiration alerts
+- Stock shortage calculation
+- Expiring item quantity warnings
+- Database error handling
+- Automated unit and integration testing
+
+### Technology Stack
+
+- Python
+- SQLite
+- SQL
+- Pytest
+- Git and GitHub
+
+### Database Migration
+
+To migrate existing CSV inventory data into SQLite:
+
+```bash
+python src/migration.py
+```
+
+Migration is intended for an empty database.
+The original CSV file is preserved.
+
+### Running the Application
+
+```bash
+python src/main.py
+```
+
+### Running Automated Tests
+
+```bash
+python -m pytest -v
+```
+
+The project currently includes 36 automated tests.
+
+### Future Development
+
+- Batch and lot management
+- FEFO inventory management
+- Stock movement history
+- Multi-department inventory
+- User authentication
+- Web-based interface
+- Interactive dashboard

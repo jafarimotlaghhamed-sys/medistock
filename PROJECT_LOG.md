@@ -192,3 +192,44 @@ Date: 2026-12-07
 - Replace CSV storage with database storage.
 - Implement batch management.
 - Implement FEFO inventory management.
+## 2026-12-14 — SQLite Database Integration (v0.2.0)
+
+### Completed
+
+- Created feature/sqlite-database branch.
+- Implemented SQLite database initialization.
+- Created inventory table with database constraints.
+- Implemented SQL-based CRUD operations.
+- Migrated existing CSV inventory data to SQLite.
+- Created DatabaseInventory class.
+- Connected the CLI to SQLite.
+- Optimized low stock and expiration queries.
+- Added stock shortage calculations.
+- Improved expiration warning messages.
+- Implemented database error handling.
+- Updated existing automated tests.
+- Added database and migration tests.
+- Added integration and persistence tests.
+- Successfully passed all 36 automated tests.
+- Updated .gitignore to protect local inventory data.
+- Removed trailing whitespace.
+- Updated README.md.
+
+### Test Results
+
+- Total tests: 36
+- Passed: 36
+- Failed: 0
+
+### Current Status
+
+- SQLite integration completed.
+- Release v0.2.0 pending.
+- Changes are on feature/sqlite-database.
+
+### Next Development Phase
+
+- Batch and lot management.
+- Multiple expiration dates per medical item.
+- Stock movement tracking.
+- FEFO inventory management.

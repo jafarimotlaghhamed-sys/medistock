@@ -37,3 +37,39 @@
 - [ ] Documentation
 - [ ] Deployment
 - [ ] Portfolio presentation
+## Version 0.2.0 — Database Integration
+
+- [x] SQLite database implementation
+- [x] Database constraints
+- [x] SQL CRUD operations
+- [x] CSV data migration
+- [x] CLI database integration
+- [x] SQL-based inventory alerts
+- [x] Database error handling
+- [x] Automated database tests
+- [x] Integration testing
+- [x] Documentation updates
+- [ ] GitHub Pull Request
+- [ ] Merge into main
+- [ ] Release v0.2.0
+
+## Version 0.3.0 — Advanced Inventory Management
+
+- [ ] Batch and lot management
+- [ ] Multiple expiration dates per item
+- [ ] Stock entry and withdrawal
+- [ ] Stock movement history
+- [ ] FEFO inventory management
+- [ ] Database relationship design
+- [ ] Advanced automated testing
+
+## Future Development
+
+- [ ] Multi-department inventory
+- [ ] User authentication
+- [ ] Role-based access control
+- [ ] Django backend
+- [ ] REST API
+- [ ] Web interface
+- [ ] Interactive dashboard
+- [ ] Deployment

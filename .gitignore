@@ -224,3 +224,7 @@ __marimo__/
 
 data/inventory.csv
 data/inventory.tmp
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
