@@ -223,9 +223,12 @@ Date: 2026-12-07
 
 ### Current Status
 
+### Current Status
+
 - SQLite integration completed.
-- Release v0.2.0 pending.
-- Changes are on feature/sqlite-database.
+- All 36 local automated tests passed.
+- Changes merged into main.
+- Release v0.2.0 published successfully.
 
 ### Next Development Phase
 

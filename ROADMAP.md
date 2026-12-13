@@ -49,9 +49,9 @@
 - [x] Automated database tests
 - [x] Integration testing
 - [x] Documentation updates
-- [ ] GitHub Pull Request
-- [ ] Merge into main
-- [ ] Release v0.2.0
+- [x] GitHub Pull Request
+- [x] Merge into main
+- [x] Release v0.2.0
 
 ## Version 0.3.0 — Advanced Inventory Management
 
