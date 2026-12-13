@@ -1,31 +1,41 @@
+import sqlite3
 import main
-from inventory import Inventory
 
 
-def test_save_inventory_error(monkeypatch, capsys):
+def test_database_connection_error(monkeypatch, capsys):
 
-    def fake_save(items):
-        raise PermissionError("Access denied")
+    def fake_inventory():
+        raise sqlite3.OperationalError("Unable to open database")
 
-    monkeypatch.setattr(main, "save_items", fake_save)
-
-    inventory = Inventory()
-
-    assert main.save_inventory(inventory) is False
-
-    output = capsys.readouterr().out
-
-    assert "Error saving inventory" in output
-    
-def test_load_inventory_error(monkeypatch, capsys):
-
-    def fake_load():
-        raise ValueError("Invalid inventory file")
-
-    monkeypatch.setattr(main, "load_items", fake_load)
+    monkeypatch.setattr(main, "DatabaseInventory", fake_inventory)
 
     main.main()
 
-    output = capsys.readouterr().out
+    captured = capsys.readouterr()
 
-    assert "Error loading inventory" in output
+    assert "Error connecting to database" in captured.out
+
+
+def test_database_operation_error(monkeypatch, capsys):
+
+    class FakeInventory:
+
+        def display_all_items(self):
+            raise sqlite3.OperationalError("Database is locked")
+
+    monkeypatch.setattr(main, "DatabaseInventory", FakeInventory)
+
+    choices = iter(["2", "0"])
+
+    monkeypatch.setattr(
+        "builtins.input",
+        lambda prompt: next(choices)
+    )
+
+    main.main()
+
+    captured = capsys.readouterr()
+
+    assert "Database error" in captured.out
+    assert "Operation failed" in captured.out
+    assert "Goodbye!" in captured.out
