@@ -1,75 +1,21 @@
-# MediStock - Development Roadmap
+# Roadmap
 
-## Phase 1 - Python CLI
-- [x] Project setup
-- [ x] Main menu
-- [x ] MedicalItem class
-- [x ] Inventory class
-- [x ] Add items
-- [x ] Display items
-- [x ] Update items
-- [x ] Delete items
-- [x ] Search items
-- - [x] Low stock alerts
-- [x] Expiration date alerts
--[x ] Input validation
-- [x ] CSV storage
-- [x] Automatic data loading
-- [x] Automatic saving
-- [x] Safe file replacement
-- [x] Basic file error handling
-- [ x] Automated testing
+| Milestone | Delivered |
+|---|---|
+| v0.1.0 | In-memory catalog, English CLI, validation, alerts, CSV loading and safe replacement on save. |
+| v0.2.0 | SQLite persistence, constraints, catalog CRUD, CSV import, SQL alerts and integration tests. |
+| v0.3.0 candidate | Lot tracking, independent expiration dates, transactional receipts and issues, FEFO, disposal, movement history, batch alerts and verified offline migration. |
 
-## Phase 2 - Database
-- [ ] SQL
-- [ ] SQLite integration
-- [ ] Database design
+## Planned work
 
-## Phase 3 - Web Application
-- [ ] Django
-- [ ] HTML and CSS
-- [ ] User authentication
-- [ ] Inventory dashboard
+Department-level inventory, user accounts and roles, Django, a REST API, web UI, dashboards, deployment and portfolio presentation remain proposals. Timing and acceptance criteria require owner review.
 
-## Phase 4 - Testing and Deployment
-- [ ] Automated tests
-- [ ] Error handling
-- [ ] Documentation
-- [ ] Deployment
-- [ ] Portfolio presentation
-## Version 0.2.0 — Database Integration
+## Technical debt
 
-- [x] SQLite database implementation
-- [x] Database constraints
-- [x] SQL CRUD operations
-- [x] CSV data migration
-- [x] CLI database integration
-- [x] SQL-based inventory alerts
-- [x] Database error handling
-- [x] Automated database tests
-- [x] Integration testing
-- [x] Documentation updates
-- [x] GitHub Pull Request
-- [x] Merge into main
-- [x] Release v0.2.0
+Measure ledger verification memory use on larger offline copies. Retiring legacy columns requires an approved migration and recovery design. Historical reconciliation can require independent records.
 
-## Version 0.3.0 — Advanced Inventory Management
+See the [development log](PROJECT_LOG.md) for milestones and the [handoff](docs/HANDOFF.md) for current validation.
 
-- [ ] Batch and lot management
-- [ ] Multiple expiration dates per item
-- [ ] Stock entry and withdrawal
-- [ ] Stock movement history
-- [ ] FEFO inventory management
-- [ ] Database relationship design
-- [ ] Advanced automated testing
+## Planned language support
 
-## Future Development
-
-- [ ] Multi-department inventory
-- [ ] User authentication
-- [ ] Role-based access control
-- [ ] Django backend
-- [ ] REST API
-- [ ] Web interface
-- [ ] Interactive dashboard
-- [ ] Deployment
+The approved locales are English (en), German (de), Persian (fa), French (fr), Spanish (es), Italian (it), Portuguese (pt), Arabic (ar), Turkish (tr), Simplified Chinese (zh-hans), and Russian (ru). Persian and Arabic require right-to-left layouts.
