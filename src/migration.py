@@ -1,21 +1,25 @@
 import sqlite3
-from database import DB_PATH, initialize_database
+from database import DB_PATH, initialize_database, require_inventory_version
 from storage import load_items
 
 
 def migrate_csv_to_database():
-    initialize_database()
-
-    items = load_items()
-
-    if not items:
-        print("No CSV items to migrate.")
+    try:
+        initialize_database(required_version=0)
+    except sqlite3.Error as error:
+        print(f"Migration failed: {error}")
         return
 
     connection = sqlite3.connect(DB_PATH)
-
     try:
         with connection:
+            connection.execute("BEGIN IMMEDIATE")
+            require_inventory_version(connection, 0)
+            items = load_items()
+            if not items:
+                print("No CSV items to migrate.")
+                return
+
             cursor = connection.cursor()
 
             cursor.execute("SELECT COUNT(*) FROM items")

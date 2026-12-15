@@ -228,3 +228,24 @@ data/*.db
 data/*.db-journal
 data/*.db-wal
 data/*.db-shm
+
+# Local inventory and recovery material
+/data/**
+!/data/.gitkeep
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.bak
+*.pem
+*.key
+.env.*
+credentials*.json
+
+# Private working notes and local tooling
+/CODEX_REPORT.md
+/TECHNICAL_AUDIT.md
+/PROJECT_CONTEXT.md
+/AGENTS.md
+/.codex/
+/.agents/

@@ -7,7 +7,7 @@ def test_database_connection_error(monkeypatch, capsys):
     def fake_inventory():
         raise sqlite3.OperationalError("Unable to open database")
 
-    monkeypatch.setattr(main, "DatabaseInventory", fake_inventory)
+    monkeypatch.setattr(main.DatabaseInventory, "for_batches", fake_inventory)
 
     main.main()
 
@@ -20,10 +20,10 @@ def test_database_operation_error(monkeypatch, capsys):
 
     class FakeInventory:
 
-        def display_all_items(self):
+        def list_catalog_items(self):
             raise sqlite3.OperationalError("Database is locked")
 
-    monkeypatch.setattr(main, "DatabaseInventory", FakeInventory)
+    monkeypatch.setattr(main.DatabaseInventory, "for_batches", FakeInventory)
 
     choices = iter(["2", "0"])
 

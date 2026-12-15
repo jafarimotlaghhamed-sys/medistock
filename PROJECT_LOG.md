@@ -1,5 +1,7 @@
 # MediStock - Development Log
 
+Earlier session entries describe the project at the recorded date. Current plans are in the [roadmap](ROADMAP.md).
+
 ## Session 01 - 2026-12-06
 
 ### Completed
@@ -236,3 +238,8 @@ Date: 2026-12-07
 - Multiple expiration dates per medical item.
 - Stock movement tracking.
 - FEFO inventory management.
+
+
+## 2026-12-15 — v0.3.0 release preparation
+
+The batch API, ledger, CLI and offline migration procedure passed 186 tests. Local cutover preserved catalog metadata, balances and expirations. Read-only reports passed after reopening. See the [release notes](docs/RELEASE_NOTES_0.3.0.md).

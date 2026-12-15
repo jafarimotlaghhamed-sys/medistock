@@ -1,163 +1,22 @@
 # MediStock
 
-Hospital Inventory Management System
+MediStock is an educational Python CLI for tracking medical supplies by lot and expiration date. Use synthetic data. The v0.3.0 release candidate uses SQLite schema version 1.
 
-## Overview
+## Run locally
 
-MediStock is a Python-based inventory management
-application designed to manage medical supplies
-and hospital inventory.
+From the repository root, activate a Python environment with the packages listed in requirements.txt. Run the tests with `python -m pytest -q`. Database tests use temporary files.
 
-The project is inspired by real-world challenges
-in healthcare inventory management.
+Run `python src/main.py` with a prepared database at `data/medistock.db`. Startup checks the schema before opening the menu. For a fresh checkout, follow the empty database procedure or the offline conversion procedure in the [migration guide](docs/MIGRATION.md).
 
-## Current Features
+## Use the inventory
 
-- Register medical supplies and medications
-- Display and search inventory items
-- Edit item details and stock quantities
-- Delete inventory items
-- Low stock alerts
-- Expiration date alerts
-- Duplicate ID prevention
-- User input validation
-- Persistent CSV storage
-- Automatic data loading and saving
-- Safe file replacement
-- Basic file error handling
+| Menu | Workflow |
+|---|---|
+| 1 to 5 | Register, list, search and edit catalog metadata. Delete an unused item. |
+| 6 to 11 | Inspect lots, receive a batch, add units, issue from a specific lot or by FEFO, and dispose of expired stock. |
+| 12 to 15 | Inspect total, available and blocked quantities, movement history, low stock and expiration alerts. |
+| 0 | Exit. |
 
-## Technologies
+Receive a batch after creating an item to establish its first stock. FEFO selects available batches by earliest expiration, then batch ID. Units expiring today are blocked for issue and eligible for disposal. A low stock alert appears when available stock reaches or falls below the item's minimum.
 
-- Python
-- Object-oriented programming
-- CSV
-- Git
-- GitHub
-- Markdown
-
-## Getting Started
-
-Clone the repository:
-
-    git clone https://github.com/jafarimotlaghhamed-sys/medistock.git
-
-Navigate to the project:
-
-    cd medistock
-
-Run the application:
-
-    python src/main.py
-
-## Project Structure
-
-    medistock/
-    ├── src/
-    │   ├── main.py
-    │   ├── medical_item.py
-    │   ├── inventory.py
-    │   ├── validators.py
-    │   └── storage.py
-    ├── data/
-    ├── tests/
-    ├── README.md
-    ├── PROJECT_LOG.md
-    └── ROADMAP.md
-
-## Automated Testing
-
-MediStock includes 22 automated tests covering
-inventory operations, input validation, expiration
-calculations, CSV storage and file error handling.
-
-Install dependencies:
-
-    python -m pip install -r requirements.txt
-
-Run all tests:
-
-    python -m pytest -v
-
-Current test results: 22 passed.
-
-
-
-## Future Development
-
-- SQL and SQLite integration
-- Batch management
-- FEFO inventory management
-- User authentication
-- Django web application
-- Interactive dashboard
-
-## Current Version
-
-v0.1.0 - Initial CLI version
-
-## Disclaimer
-
-This is an educational portfolio project.
-It is not intended for clinical or production use.
-Only fictional inventory data should be used.
-
-## License
-
-MIT License
-## Version 0.2.0 — SQLite Database Integration
-
-### New Features
-
-- SQLite database integration
-- Persistent inventory storage
-- CSV to SQLite data migration
-- SQL-based CRUD operations
-- SQL-based low stock alerts
-- SQL-based expiration alerts
-- Stock shortage calculation
-- Expiring item quantity warnings
-- Database error handling
-- Automated unit and integration testing
-
-### Technology Stack
-
-- Python
-- SQLite
-- SQL
-- Pytest
-- Git and GitHub
-
-### Database Migration
-
-To migrate existing CSV inventory data into SQLite:
-
-```bash
-python src/migration.py
-```
-
-Migration is intended for an empty database.
-The original CSV file is preserved.
-
-### Running the Application
-
-```bash
-python src/main.py
-```
-
-### Running Automated Tests
-
-```bash
-python -m pytest -v
-```
-
-The project currently includes 36 automated tests.
-
-### Future Development
-
-- Batch and lot management
-- FEFO inventory management
-- Stock movement history
-- Multi-department inventory
-- User authentication
-- Web-based interface
-- Interactive dashboard
+See the [release notes](docs/RELEASE_NOTES_0.3.0.md), [architecture](docs/ARCHITECTURE.md), [roadmap](ROADMAP.md), [development log](PROJECT_LOG.md) and [MIT license](LICENSE).
