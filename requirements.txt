@@ -4,3 +4,7 @@ packaging==26.4
 pluggy==1.7.0
 Pygments==2.21.0
 pytest==9.2.0
+Django==5.2.20
+asgiref==3.14.0
+sqlparse==0.6.1
+tzdata==2026.6; sys_platform == "win32"

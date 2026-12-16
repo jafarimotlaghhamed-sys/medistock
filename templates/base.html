@@ -1,0 +1,36 @@
+{% load i18n %}{% get_current_language as language %}{% get_current_language_bidi as rtl %}<!doctype html>
+<html lang="{{ language }}" dir="{% if rtl %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}MediStock{% endblock %}</title>
+  <style>
+    body { font: 1.1rem/1.6 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding-inline: 1rem; }
+    header { border-block-end: 1px solid #aaa; padding-block-end: 1rem; }
+    input, select, button { font: inherit; }
+    .technical { direction: ltr; unicode-bidi: isolate; }
+    .errorlist { color: #962921; }
+    main { overflow-wrap: anywhere; }
+    .stock-table { overflow-x: auto; }
+    .stock-table table { width: 100%; }
+    .stock-table th, .stock-table td { padding-inline: .2rem; text-align: start; }
+    .stock-table th { overflow-wrap: normal; hyphens: auto; }
+    .stock-table td:not(:nth-child(2)) { white-space: nowrap; }
+  </style>
+</head>
+<body>
+<header>
+  <strong lang="en" dir="ltr">MediStock</strong>
+  <form method="post" action="{% url 'set_language' %}">
+    {% csrf_token %}
+    <input type="hidden" name="next" value="{{ request.get_full_path }}">
+    <label for="language">{% translate "Language" %}</label>
+    <select name="language" id="language">
+      {% get_available_languages as languages %}
+      {% for code, name in languages %}<option lang="{{ code }}" value="{{ code }}"{% if code == language %} selected{% endif %}>{{ name }}</option>{% endfor %}
+    </select>
+    <button>{% translate "Apply language" %}</button>
+  </form>
+</header>
+<main>{% block content %}{% endblock %}</main>
+</body></html>

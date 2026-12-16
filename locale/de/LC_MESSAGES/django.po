@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Apply language"
+msgstr "Sprache anwenden"
+
+msgid "Sign in"
+msgstr "Anmelden"
+
+msgid "Account home"
+msgstr "Kontoseite"
+
+msgid "Signed in as"
+msgstr "Angemeldet als"
+
+msgid "Sign out"
+msgstr "Abmelden"
+
+msgid "Inventory summary"
+msgstr "Bestandsübersicht"
+
+msgid "Item ID"
+msgstr "Artikelkennung"
+
+msgid "Item name"
+msgstr "Artikelname"
+
+msgid "Total"
+msgstr "Gesamt"
+
+msgid "Available"
+msgstr "Verfügbar"
+
+msgid "Blocked"
+msgstr "Gesperrt"
+
+msgid "No catalog items."
+msgstr "Keine Katalogartikel."

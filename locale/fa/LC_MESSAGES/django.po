@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Language"
+msgstr "زبان"
+
+msgid "Apply language"
+msgstr "اعمال زبان"
+
+msgid "Sign in"
+msgstr "ورود"
+
+msgid "Account home"
+msgstr "صفحهٔ حساب"
+
+msgid "Signed in as"
+msgstr "وارد شده با نام"
+
+msgid "Sign out"
+msgstr "خروج"
+
+msgid "Inventory summary"
+msgstr "خلاصهٔ موجودی"
+
+msgid "Item ID"
+msgstr "شناسهٔ قلم"
+
+msgid "Item name"
+msgstr "نام قلم"
+
+msgid "Total"
+msgstr "کل"
+
+msgid "Available"
+msgstr "قابل برداشت"
+
+msgid "Blocked"
+msgstr "مسدود"
+
+msgid "No catalog items."
+msgstr "کاتالوگ خالی است."

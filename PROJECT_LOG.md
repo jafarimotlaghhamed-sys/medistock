@@ -243,3 +243,17 @@ Date: 2026-12-07
 ## 2026-12-15 — v0.3.0 release preparation
 
 The batch API, ledger, CLI and offline migration procedure passed 186 tests. Local cutover preserved catalog metadata, balances and expirations. Read-only reports passed after reopening. See the [release notes](docs/RELEASE_NOTES_0.3.0.md).
+
+## Tasks 07–11 — From CLI inventory to a Django backend
+
+| Package | Implementation and evidence |
+|---|---|
+| 07 · Web foundation | Django uses a separate SQLite database and a custom user model from its first migration. Session authentication and language selection support English, German and Persian, including RTL layout. Seven Django tests passed alongside the 186 CLI tests. |
+| 08 · Inventory transactions | Catalog items, batches and stock movements became ORM models. Atomic services update balances and append history together. A rehearsal checked a synthetic legacy snapshot against the imported rows before recording its digest. The Django suite grew to 22 passing tests. |
+| 09 · Ledger and read access | SQLite triggers guard posted movements against update, deletion and identity replacement. Operational writes recheck the actor and permission inside the transaction. FEFO uses ordered pages of 128 and rolls back an unsuccessful allocation. The authorized summary became the first web consumer. The Django suite reached 38 passing tests. |
+| 10A · Numerical and date boundaries | Exact aggregation handles multiple valid batches whose combined quantity exceeds the signed 64-bit range. One query preserves a consistent view of available and blocked stock. Django validates the IANA business timezone at startup. UTC remains the default. |
+| 10B · Recovery and acceptance | A live-WAL backup rehearsal recovered committed records, permissions and ledger guards. Headless Edge checked synthetic rows and keyboard access in three languages at two viewport sizes. The candidate passed 45 Django and 186 CLI tests. |
+
+Five measured repetitions on 4,000 synthetic items put median Unicode casefold search at 17.8 ms and a 129-batch FEFO withdrawal at 166.2 ms. Exact aggregation took 168.2 ms versus 125.5 ms for native SUM. The exact runs ranged from 132.3 to 367.7 ms. Both queries used one SQL call and peaked at 3.56 MiB of traced Python allocations. These measurements describe the local Windows fixture. See the [benchmark results](docs/RELEASE_NOTES_0.4.0.md).
+
+Task 11 verified that the 88 public files matched the Task 10 checkpoint before release editing and that the four protected database digests still matched. In an isolated release copy, 186 CLI and 45 Django tests passed. An authorized request displayed the exact total of 9,223,372,036,854,777,009 units, including 1,200 blocked units. Both translation catalogs matched their compiled sources. The publication workflow repeats the tests from the committed archive and compares the merged tree with the tested tree before tagging. Production deployment still requires organization-scoped permissions, PostgreSQL validation, secure deployment, monitoring and larger workload tests.

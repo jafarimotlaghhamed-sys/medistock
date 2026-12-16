@@ -11,3 +11,13 @@ SQLite replaced CSV as the primary store. Added constraints, SQL alerts, CSV imp
 ## v0.1.0 — 2026-12-06
 
 Introduced the CLI, inventory validation, basic alerts and CSV persistence. Automated testing reached 22 passing cases on December 7. See the [development log](../PROJECT_LOG.md).
+
+## v0.4.0 development-stage release
+
+Added the Django foundation, custom accounts and session authentication with an English, German and Persian interface.
+
+Task 08 adds the Django inventory schema, transactional stock services, FEFO and alerts, a synthetic v1 import rehearsal, file-backed concurrency tests and authentication regressions. The account page title is localized.
+
+D6 adds an authenticated inventory summary, protected actor attribution and SQLite append-only enforcement, a configurable business date, Unicode search and FEFO memory improvements, and stronger synthetic import and concurrency coverage.
+
+D7 adds exact oversized stock summaries, business timezone startup validation, repeated benchmark measurements and a verified SQLite snapshot and restoration procedure. Summary numbers follow locale grouping and the table supports keyboard scrolling on narrow screens. See the [v0.4.0 development release notes](RELEASE_NOTES_0.4.0.md).
