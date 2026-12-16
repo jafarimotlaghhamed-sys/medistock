@@ -236,6 +236,8 @@ data/*.db-shm
 *.db-*
 *.sqlite
 *.sqlite3
+*.sqlite3-*
+*.sqlite-*
 *.bak
 *.pem
 *.key
@@ -249,3 +251,4 @@ credentials*.json
 /AGENTS.md
 /.codex/
 /.agents/
+!/locale/*/LC_MESSAGES/django.mo

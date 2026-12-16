@@ -4,11 +4,15 @@
 |---|---|
 | v0.1.0 | In-memory catalog, English CLI, validation, alerts, CSV loading and safe replacement on save. |
 | v0.2.0 | SQLite persistence, constraints, catalog CRUD, CSV import, SQL alerts and integration tests. |
-| v0.3.0 candidate | Lot tracking, independent expiration dates, transactional receipts and issues, FEFO, disposal, movement history, batch alerts and verified offline migration. |
+| v0.3.0 | Lot tracking, independent expiration dates, transactional receipts and issues, FEFO, disposal, movement history, batch alerts and verified offline migration. |
+
+## v0.4.0 development-stage backend
+
+D1-D3 provide the Django foundation, session authentication and language selection for English, German and Persian. The remaining approved languages require completed catalogs and interface review.
 
 ## Planned work
 
-Department-level inventory, user accounts and roles, Django, a REST API, web UI, dashboards, deployment and portfolio presentation remain proposals. Timing and acceptance criteria require owner review.
+Department-level inventory, organizational roles, a REST API, web UI, dashboards, deployment and portfolio presentation remain proposals. Timing and acceptance criteria require owner review.
 
 ## Technical debt
 
@@ -19,3 +23,11 @@ See the [development log](PROJECT_LOG.md) for milestones and the [handoff](docs/
 ## Planned language support
 
 The approved locales are English (en), German (de), Persian (fa), French (fr), Spanish (es), Italian (it), Portuguese (pt), Arabic (ar), Turkish (tr), Simplified Chinese (zh-hans), and Russian (ru). Persian and Arabic require right-to-left layouts.
+
+## D4–D5 checkpoint
+
+D4 delivers Django inventory models and D5 delivers transactional services, reports and synthetic legacy import rehearsal. D6 integrates the read-only summary with these services. Facility and department boundaries and role-based permissions belong to v0.6.0.
+
+## D6 checkpoint
+
+The read-only inventory summary connects authenticated, authorized requests to the ORM stock service in English, German and Persian. D7 verified the candidate, synthetic upgrade and restoration, localized summary and basic keyboard access. Production deployment decisions and broader accessibility testing remain open. Full organizational authorization remains scheduled for v0.6.0.

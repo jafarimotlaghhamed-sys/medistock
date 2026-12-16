@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Sign in" %} | MediStock{% endblock %}
+{% block content %}
+<h1>{% translate "Sign in" %}</h1>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <input type="hidden" name="next" value="{{ next }}">
+  <button>{% translate "Sign in" %}</button>
+</form>
+{% endblock %}

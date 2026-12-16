@@ -1,7 +1,11 @@
 """Read-only checks for a legacy snapshot and its operational ledger."""
+from contextlib import closing
 from datetime import date
 
-from catalog import CatalogItem
+if __package__:
+    from .catalog import CatalogItem
+else:  # Standalone CLI modules
+    from catalog import CatalogItem
 
 
 def check_integrity(db):
@@ -28,7 +32,7 @@ def catalog_snapshot(db):
     return rows
 
 
-def verify_inventory(db, original=None):
+def verify_inventory(db, original=None, *, allow_unclassified=False):
     """Compare fresh conversions to the snapshot. Later issues may change balances."""
     if db.execute("PRAGMA user_version").fetchone() != (1,):
         raise ValueError("Expected database version 1.")
@@ -48,13 +52,16 @@ def verify_inventory(db, original=None):
     movements = db.execute("""
         SELECT movement_id, batch_id, movement_type, quantity, movement_kind, reason, created_at
         FROM stock_movements ORDER BY movement_id
-    """).fetchall()
-    for mid, bid, direction, qty, kind, _, _ in movements:
-        if (type(qty) is not int or qty <= 0 or
-                (direction, kind) not in {("IN", "OPENING_BALANCE"), ("IN", "RECEIPT"),
-                                          ("OUT", "ISSUE"), ("OUT", "DISPOSAL")}):
-            raise ValueError(f"Invalid or unclassified movement {mid} for batch {bid}.")
-        ledger.setdefault(bid, []).append((kind, qty if direction == "IN" else -qty))
+    """)
+    valid_pairs = {("IN", "OPENING_BALANCE"), ("IN", "RECEIPT"), ("OUT", "ISSUE"), ("OUT", "DISPOSAL")}
+    if allow_unclassified:
+        valid_pairs.update({("IN", "UNCLASSIFIED"), ("OUT", "UNCLASSIFIED")})
+    with closing(movements):
+        for mid, bid, direction, qty, kind, _, _ in movements:
+            if (type(qty) is not int or qty <= 0 or
+                    (direction, kind) not in valid_pairs):
+                raise ValueError(f"Invalid or unclassified movement {mid} for batch {bid}.")
+            ledger.setdefault(bid, []).append((kind, qty if direction == "IN" else -qty))
 
     legacy = {key: (qty, expiry) for key, _, _, _, qty, expiry in items}
     expected = {key for key, (qty, expiry) in legacy.items()

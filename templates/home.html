@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Account home" %} | MediStock{% endblock %}
+{% block content %}
+<h1>{% translate "Account home" %}</h1>
+<p>{% translate "Signed in as" %} <bdi dir="auto">{{ user.get_username }}</bdi></p>
+{% if perms.inventory.view_catalogitem %}<p><a href="{% url 'inventory_summary' %}">{% translate "Inventory summary" %}</a></p>{% endif %}
+<form method="post" action="{% url 'logout' %}">{% csrf_token %}<button>{% translate "Sign out" %}</button></form>
+{% endblock %}
