@@ -27,3 +27,13 @@ D16. Task 09 requires an explicit business timezone. D6 defaults to the existing
 D17. Task 10 authorizes exact per-item sums and startup timezone validation. Keep report ordering, single-query reads, and the UTC default. Register a SQLite aggregate to preserve exact totals and low-stock comparisons without retrying a failed transaction. Windows uses the existing tzdata dependency.
 
 D18. The D7 rehearsal uses online SQLite backup and fresh destination names. This preserves committed WAL transactions and historical data that an older schema cannot represent. Operational activation and publication require owner decisions.
+
+D19. In Task 12A/B the owner authorized project-scoped adoption of Markdown skills and the existing documentation workflow. This avoids an agent runtime, hooks or a second memory store. The [harness guide](AGENT_HARNESS.md) records scope and reversal.
+
+D20. Approved by the owner in Task 12C/D on 2026-12-18. Extend the existing project lesson index and private task report with evidence review and explicit owner approval for permanent rules. This preserves project history without a runtime dependency. Evidence-backed candidates remain advisory until approval. See the [learning workflow](AGENT_HARNESS.md#controlled-learning).
+
+Under D20 the owner explicitly approved REV-02 on 2026-12-18 in Task 12F as a verified MediStock review practice. Its evidence, version scope and verification requirements are in the [lesson index](AGENT_HARNESS.md#lesson-index).
+
+D21. Approved by the owner in Task 12C/D on 2026-12-18. Daily development includes task design and implementation, relevant automated tests, security and correctness checks, documentation, learning and a concise handoff. Check critical security and data integrity during development. Reserve the comprehensive independent audit for a dedicated fresh review session before publishing each future version.
+
+Give the reviewer the candidate source and changes. Review architecture, correctness, security and authorization, database integrity and concurrency, performance, maintainability, regression risk, test quality and coverage, localization and RTL, accessibility and UI/UX where applicable, documentation, privacy and release readiness. Record severity, file references, evidence, reproduction where feasible and whether each finding is confirmed or hypothetical. Fix confirmed blockers and repeat the relevant verification on the final candidate before publication. A fresh same-model review provides context independence only. Add a human or different model family when justified. Kilo and Ollama are optional.

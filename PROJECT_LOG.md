@@ -257,3 +257,25 @@ The batch API, ledger, CLI and offline migration procedure passed 186 tests. Loc
 Five measured repetitions on 4,000 synthetic items put median Unicode casefold search at 17.8 ms and a 129-batch FEFO withdrawal at 166.2 ms. Exact aggregation took 168.2 ms versus 125.5 ms for native SUM. The exact runs ranged from 132.3 to 367.7 ms. Both queries used one SQL call and peaked at 3.56 MiB of traced Python allocations. These measurements describe the local Windows fixture. See the [benchmark results](docs/RELEASE_NOTES_0.4.0.md).
 
 Task 11 verified that the 88 public files matched the Task 10 checkpoint before release editing and that the four protected database digests still matched. In an isolated release copy, 186 CLI and 45 Django tests passed. An authorized request displayed the exact total of 9,223,372,036,854,777,009 units, including 1,200 blocked units. Both translation catalogs matched their compiled sources. The publication workflow repeats the tests from the committed archive and compares the merged tree with the tested tree before tagging. Production deployment still requires organization-scoped permissions, PostgreSQL validation, secure deployment, monitoring and larger workload tests.
+
+## 2026-12-17 — Task 12A + 12B, project agent skills
+
+The A/B and C/D entries below preserve their original checkpoints. Their pending actions describe those dates. The [current handoff](docs/HANDOFF.md) records the owner review after Task 12F.
+
+The harness branch starts at the published v0.4.0 main commit `520c811`. We inspected ECC 2.2.3 at `212717e508c9a0f30032cda16d192cc5c3fa976b` and adapted its research, verification and evaluation workflows to the existing inventory contracts and Windows test environment. Eight project skills use the existing decision log and handoff for recovery. No runtime package, hook or MCP server was installed. See the [harness guide](docs/AGENT_HARNESS.md) for attribution and invocation examples.
+
+The extension session catalog and the bundled app server listed all eight skills. The isolated application suites passed 186 CLI and 45 Django tests. System, migration and dependency checks passed, and the four protected legacy digests matched Task 11. Independent IDE invocation, behavioral evaluation and owner acceptance remain open for Task 12C. Token usage was unavailable.
+
+## 2026-12-18 — Task 12C/D, harness validation and project learning
+
+Reviewed eight discoverable skill definitions against the v0.4.0 contracts. Corrected the SQLite contention guidance and clarified proportional verification for document edits. The existing lesson index now points to approved decisions, tested behavior and historical observations. Private candidates need independent evidence assessment and explicit owner approval for promotion. D21 schedules comprehensive independent audits before publication while keeping critical checks in daily work.
+
+In an isolated manifest copy, 186 CLI and 45 Django tests passed, including competing withdrawals and failed imports. Django system and migration checks and pip check passed. All four protected legacy digests matched Task 11. The SQLite backend omitted FOR UPDATE from the inspected query. Explicit file-based use and catalog discovery were observed. Fresh IDE selection and owner acceptance remain open. See the [handoff](docs/HANDOFF.md) for reproduction and the Task 14 starting point.
+
+## 2026-12-18 — Task 12F, tooling package prepared for owner review
+
+The owner reported passes for explicit discovery, implicit skill use, a documentation-only control and controlled recovery. The [handoff](docs/HANDOFF.md) records the original criteria and remaining evidence gaps. The owner approved REV-02 as a scoped review practice. All eight definitions validated; the isolated CLI and Django suites passed 186 and 45 tests. Django system and migration checks and dependency checks passed. The owner review precedes any authorization for Task 14 planning.
+
+## 2026-12-18 — Task 12G, owner acceptance
+
+The owner accepted PASS WITH LIMITATIONS and authorized a pull request for the development tooling. The Task 12F evidence and its original scope remain the basis for acceptance.

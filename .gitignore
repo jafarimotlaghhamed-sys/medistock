@@ -243,6 +243,7 @@ data/*.db-shm
 *.key
 .env.*
 credentials*.json
+/.aws/
 
 # Private working notes and local tooling
 /CODEX_REPORT.md
@@ -250,5 +251,27 @@ credentials*.json
 /PROJECT_CONTEXT.md
 /AGENTS.md
 /.codex/
-/.agents/
+/.vscode/
+/.mcp.json
+# Only these reviewed, portable instructions are candidates for a future manifest.
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/medistock-inventory/
+!/.agents/skills/medistock-django-security/
+!/.agents/skills/medistock-db-recovery/
+!/.agents/skills/medistock-frontend/
+!/.agents/skills/medistock-verify/
+!/.agents/skills/medistock-release/
+!/.agents/skills/medistock-context/
+!/.agents/skills/medistock-research/
+/.agents/skills/*/*
+!/.agents/skills/medistock-inventory/SKILL.md
+!/.agents/skills/medistock-django-security/SKILL.md
+!/.agents/skills/medistock-db-recovery/SKILL.md
+!/.agents/skills/medistock-frontend/SKILL.md
+!/.agents/skills/medistock-verify/SKILL.md
+!/.agents/skills/medistock-release/SKILL.md
+!/.agents/skills/medistock-context/SKILL.md
+!/.agents/skills/medistock-research/SKILL.md
 !/locale/*/LC_MESSAGES/django.mo
