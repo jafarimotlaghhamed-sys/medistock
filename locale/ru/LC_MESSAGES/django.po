@@ -1,0 +1,476 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Apply language"
+msgstr "Применить язык"
+
+msgid "Sign in"
+msgstr "Войти"
+
+msgid "Account home"
+msgstr "Главная страница учётной записи"
+
+msgid "Signed in as"
+msgstr "Пользователь"
+
+msgid "Sign out"
+msgstr "Выйти"
+
+msgid "Inventory summary"
+msgstr "Сводка по запасам"
+
+msgid "Item ID"
+msgstr "Код позиции"
+
+msgid "Item name"
+msgstr "Наименование"
+
+msgid "Total"
+msgstr "Всего"
+
+msgid "Available"
+msgstr "Доступно"
+
+msgid "Blocked"
+msgstr "Заблокировано"
+
+msgid "No catalog items."
+msgstr "В каталоге нет позиций."
+
+msgid "Workspace"
+msgstr "Рабочая область"
+
+msgid "Synthetic demo"
+msgstr "Демонстрационные данные"
+
+msgid "Preferences"
+msgstr "Настройки"
+
+msgid "Appearance"
+msgstr "Оформление"
+
+msgid "System"
+msgstr "Как в системе"
+
+msgid "Light"
+msgstr "Светлое"
+
+msgid "Dark"
+msgstr "Тёмное"
+
+msgid "Skip to content"
+msgstr "К содержимому"
+
+msgid "Toggle navigation"
+msgstr "Показать или скрыть меню"
+
+msgid "Quick navigation"
+msgstr "Быстрая навигация"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "Inventory"
+msgstr "Запасы"
+
+msgid "Receipt preview"
+msgstr "Предпросмотр приёмки"
+
+msgid "Check the form below."
+msgstr "Проверьте форму ниже."
+
+msgid "This account cannot view the inventory summary."
+msgstr "У этой учётной записи нет доступа к сводке по запасам."
+
+msgid "Examination gloves"
+msgstr "Смотровые перчатки"
+
+msgid "Sterile gauze"
+msgstr "Стерильная марля"
+
+msgid "Surgical masks"
+msgstr "Хирургические маски"
+
+msgid "Alcohol wipes"
+msgstr "Спиртовые салфетки"
+
+msgid "Medical tape"
+msgstr "Медицинский пластырь"
+
+msgid "Cotton swabs"
+msgstr "Ватные палочки"
+
+msgid "Lot"
+msgstr "Номер партии"
+
+msgid "Quantity"
+msgstr "Количество"
+
+msgid "Reason"
+msgstr "Причина"
+
+msgid "Inventory overview"
+msgstr "Обзор запасов"
+
+msgid "Sample business date"
+msgstr "Пример рабочей даты"
+
+msgid "Available units"
+msgstr "Доступно единиц"
+
+msgid "Blocked units"
+msgstr "Заблокировано единиц"
+
+msgid "Tracked lots"
+msgstr "Учтено партий"
+
+msgid "Lot overview"
+msgstr "Обзор партий"
+
+msgid "View all lots"
+msgstr "Все партии"
+
+msgid "Batch register"
+msgstr "Реестр партий"
+
+msgid "Expiry"
+msgstr "Срок годности"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Pagination"
+msgstr "Страницы"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "Page %(number)s of %(total)s"
+msgstr "Страница %(number)s из %(total)s"
+
+msgid "Use sample values. Previewing a receipt does not change stock."
+msgstr "Используйте тестовые данные. Предпросмотр приёмки не меняет остатки."
+
+msgid "Preview ready"
+msgstr "Предпросмотр готов"
+
+msgid "Preview receipt"
+msgstr "Проверить приёмку"
+
+msgid "Return to workspace"
+msgstr "Вернуться в рабочую область"
+
+msgid "Invalid request"
+msgstr "Некорректный запрос"
+
+msgid "Access denied"
+msgstr "Доступ запрещён"
+
+msgid "Page not found"
+msgstr "Страница не найдена"
+
+msgid "Service unavailable"
+msgstr "Сервис недоступен"
+
+msgid "Form verification failed"
+msgstr "Не удалось проверить форму"
+
+msgid "Medical inventory management"
+msgstr "Управление запасами медицинских материалов"
+
+msgid "Show password"
+msgstr "Показать пароль"
+
+msgid "Above minimum"
+msgstr "Выше минимума"
+
+msgid "All"
+msgstr "Все"
+
+msgid "An item with lots cannot be deleted."
+msgstr "Нельзя удалить позицию, у которой есть партии."
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Available after issue"
+msgstr "Доступно после выдачи"
+
+msgid "Batch ID"
+msgstr "Код партии"
+
+msgid "Business date"
+msgstr "Рабочая дата"
+
+msgid "Catalog"
+msgstr "Каталог"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "Confirm operation"
+msgstr "Подтвердить операцию"
+
+msgid "Confirmation expired or already used. Check history before starting again."
+msgstr "Срок подтверждения истёк или оно уже использовано. Перед повтором проверьте историю."
+
+msgid "Create item"
+msgstr "Создать позицию"
+
+msgid "Current balance"
+msgstr "Текущий остаток"
+
+msgid "Delete item"
+msgstr "Удалить позицию"
+
+msgid "Depleted"
+msgstr "Исчерпано"
+
+msgid "Direction"
+msgstr "Направление"
+
+msgid "Disposal"
+msgstr "Утилизация"
+
+msgid "Edit item"
+msgstr "Изменить позицию"
+
+msgid "Expiration alerts"
+msgstr "Оповещения о сроках годности"
+
+msgid "Expired"
+msgstr "Срок истёк"
+
+msgid "Expired units"
+msgstr "Просрочено единиц"
+
+msgid "Expires today"
+msgstr "Срок истекает сегодня"
+
+msgid "Units expiring today"
+msgstr "Единиц со сроком годности до сегодня"
+
+msgid "Units expiring in the next 30 days"
+msgstr "Единиц с истекающим в ближайшие 30 дней сроком годности"
+
+msgid "FEFO allocation"
+msgstr "Распределение по FEFO"
+
+msgid "Filter"
+msgstr "Фильтр"
+
+msgid "Inbound"
+msgstr "Приход"
+
+msgid "Insufficient available stock."
+msgstr "Недостаточно доступных запасов."
+
+msgid "Invalid preview page."
+msgstr "Неверная страница предпросмотра."
+
+msgid "Inventory changed. Review a new preview."
+msgstr "Остатки изменились. Проверьте новый расчёт."
+
+msgid "Inventory is busy. Review the current state before trying again."
+msgstr "Идёт обновление запасов. Проверьте текущее состояние перед повтором."
+
+msgid "Item ID already exists."
+msgstr "Код позиции уже существует."
+
+msgid "Item not found."
+msgstr "Позиция не найдена."
+
+msgid "Lot is ineligible or its balance is insufficient."
+msgstr "Партия не подходит или остатка недостаточно."
+
+msgid "Lot not found."
+msgstr "Партия не найдена."
+
+msgid "Low stock"
+msgstr "Мало запасов"
+
+msgid "Low-stock alerts"
+msgstr "Оповещения о низких запасах"
+
+msgid "Low-stock items"
+msgstr "Позиции с низким запасом"
+
+msgid "Minimum"
+msgstr "Минимум"
+
+msgid "Movement ID"
+msgstr "Код движения"
+
+msgid "Movement details"
+msgstr "Сведения о движении"
+
+msgid "Movement history"
+msgstr "История движений"
+
+msgid "Movement kind"
+msgstr "Вид движения"
+
+msgid "Newest first"
+msgstr "Сначала новые"
+
+msgid "Next 30 days"
+msgstr "Ближайшие 30 дней"
+
+msgid "No matching records."
+msgstr "Подходящих записей нет."
+
+msgid "Oldest first"
+msgstr "Сначала старые"
+
+msgid "Opening balance"
+msgstr "Начальный остаток"
+
+msgid "Operation recorded."
+msgstr "Операция записана."
+
+msgid "Outbound"
+msgstr "Расход"
+
+msgid "Outcome unconfirmed. Check inventory and history before any new operation."
+msgstr "Результат не подтверждён. Перед новой операцией проверьте остатки и историю."
+
+msgid "Positive balances due through the next 30 days, including overdue lots."
+msgstr "Партии с положительным остатком, просроченные или истекающие в ближайшие 30 дней."
+
+msgid "Provisional preview"
+msgstr "Предварительный просмотр"
+
+msgid "Quantity exceeds lot capacity."
+msgstr "Количество превышает вместимость партии."
+
+msgid "Receipt is allowed. These units will be blocked."
+msgstr "Приёмка разрешена. Эти единицы будут заблокированы."
+
+msgid "Receive existing lot"
+msgstr "Приёмка в существующую партию"
+
+msgid "Receive new lot"
+msgstr "Приёмка новой партии"
+
+msgid "Recent movements"
+msgstr "Последние движения"
+
+msgid "Recorded at"
+msgstr "Время записи"
+
+msgid "Recorded by"
+msgstr "Автор записи"
+
+msgid "Related lots"
+msgstr "Связанные партии"
+
+msgid "Remaining in lot"
+msgstr "Остаток в партии"
+
+msgid "Review operation"
+msgstr "Проверить операцию"
+
+msgid "Review the operation before confirming."
+msgstr "Перед подтверждением проверьте операцию."
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Search inventory"
+msgstr "Поиск по запасам"
+
+msgid "Select a lot"
+msgstr "Выбрать партию"
+
+msgid "Sort by"
+msgstr "Сортировка"
+
+msgid "Stock issue"
+msgstr "Выдача со склада"
+
+msgid "Stock receipt"
+msgstr "Приёмка на склад"
+
+msgid "This lot already exists for the selected item."
+msgstr "У выбранной позиции уже есть такая партия."
+
+msgid "Unclassified"
+msgstr "Без категории"
+
+msgid "Unknown actor"
+msgstr "Автор неизвестен"
+
+msgid "Confirmation applies to all listed pages."
+msgstr "Подтверждение относится ко всем указанным страницам."
+
+msgid "Allocation details"
+msgstr "Детали распределения"
+
+msgid "Current record"
+msgstr "Текущая запись"
+
+msgid "Calendar"
+msgstr "Календарь"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Enter a valid date in the selected calendar (YYYY-MM-DD)."
+msgstr "Введите верную дату по выбранному календарю (ГГГГ-ММ-ДД)."
+
+msgid "Gregorian"
+msgstr "Григорианский"
+
+msgid "Hijri (Umm al-Qura)"
+msgstr "Хиджра (Умм аль-Кура)"
+
+msgid "Local and Gregorian"
+msgstr "Местный и григорианский"
+
+msgid "Monitoring"
+msgstr "Контроль"
+
+msgid "Nothing was posted. Check the current balance and review again."
+msgstr "Запись не выполнена. Проверьте текущий остаток и повторите проверку."
+
+msgid "Only lots expiring today or earlier can be disposed of."
+msgstr "Утилизация разрешена только для партий, срок которых истёк или истекает сегодня."
+
+msgid "Operations"
+msgstr "Операции"
+
+msgid "Outside the local calendar range"
+msgstr "Дата вне диапазона местного календаря"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Review"
+msgstr "Проверка"
+
+msgid "Review the item details before confirming."
+msgstr "Перед подтверждением проверьте сведения о позиции."
+
+msgid "Solar Hijri"
+msgstr "Солнечная хиджра"
+
+msgid "The earliest eligible lots are used first. Review the split before confirming."
+msgstr "Сначала используются подходящие партии с ближайшим сроком годности. Перед подтверждением проверьте распределение."
+
+msgid "Through"
+msgstr "Включительно по"
+
+msgid "Units expiring today or earlier will be blocked."
+msgstr "Единицы, срок которых истёк или истекает сегодня, будут заблокированы."

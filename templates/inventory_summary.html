@@ -1,18 +1,19 @@
-{% extends "base.html" %}{% load i18n l10n %}
+{% extends "base.html" %}{% load i18n stock_display %}
 {% block title %}{% translate "Inventory summary" %} | MediStock{% endblock %}
 {% block content %}
-<h1 id="summary-title">{% translate "Inventory summary" %}</h1>
-<div class="stock-table" role="region" aria-labelledby="summary-title" tabindex="0">
-<table>
+{% translate "Inventory summary" as heading %}{% include "components/page_header.html" with heading_id="summary-title" %}
+<div class="panel stock-table" role="region" aria-labelledby="summary-title" tabindex="0">
+<table class="summary" aria-labelledby="summary-title">
   <thead><tr>
     <th scope="col">{% translate "Item ID" %}</th><th scope="col">{% translate "Item name" %}</th>
     <th scope="col">{% translate "Total" %}</th><th scope="col">{% translate "Available" %}</th>
     <th scope="col">{% translate "Blocked" %}</th>
   </tr></thead>
   <tbody>{% for item in items %}<tr>
-    <td>{% include "technical_value.html" with value=item.pk only %}</td><td><bdi>{{ item.name }}</bdi></td>
-    <td>{{ item.total_stock|localize }}</td><td>{{ item.available_stock|localize }}</td><td>{{ item.blocked_stock|localize }}</td>
+    <th scope="row">{% include "technical_value.html" with value=item.pk only %}</th><td><bdi>{{ item.name }}</bdi></td>
+    <td>{{ item.total_stock|stock_number }}</td><td>{{ item.available_stock|stock_number }}</td><td>{{ item.blocked_stock|stock_number }}</td>
   </tr>{% empty %}<tr><td colspan="5">{% translate "No catalog items." %}</td></tr>{% endfor %}</tbody>
 </table>
 </div>
+{% include "components/pagination.html" %}
 {% endblock %}

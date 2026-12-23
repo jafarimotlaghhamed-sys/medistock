@@ -53,12 +53,12 @@ class WebFoundationTests(TestCase):
                 self.assertContains(page, '<bdi dir="auto">test-user</bdi>')
         self.client.post(reverse("set_language"), {"language": "fa"})
         self.client.post(reverse("logout"))
-        self.assertContains(self.client.get(reverse("login")), "اعمال زبان")
+        self.assertContains(self.client.get(reverse("login")), "اعمال")
 
     def test_language_menu(self):
         login = self.client.get(reverse("login"))
-        self.assertContains(login, "<option ", count=3)
-        response = self.client.post(reverse("set_language"), {"language": "ar"})
+        self.assertContains(login, "<option ", count=11)
+        response = self.client.post(reverse("set_language"), {"language": "xx"})
         self.assertEqual(response.status_code, 400)
         self.assertNotIn(settings.LANGUAGE_COOKIE_NAME, response.cookies)
 

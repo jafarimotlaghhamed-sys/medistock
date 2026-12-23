@@ -1,0 +1,35 @@
+{% load i18n %}{% with current=request.resolver_match.url_name %}
+{% if demo %}
+  {% translate "Overview" as label %}{% include "components/nav_link.html" with route="demo_overview" icon="grid" %}
+  {% translate "Inventory" as label %}{% include "components/nav_link.html" with route="demo_inventory" icon="box" %}
+  {% translate "Receipt preview" as label %}{% include "components/nav_link.html" with route="demo_receipt" icon="receipt" %}
+{% elif user.is_authenticated %}
+  {% translate "Account home" as label %}{% include "components/nav_link.html" with route="home" icon="grid" %}
+  {% if perms.inventory.view_catalogitem %}
+    <strong class="nav-group">{% translate "Inventory" %}</strong>
+    {% translate "Catalog" as label %}{% include "components/nav_link.html" with route="catalog" icon="box" %}
+    {% if perms.inventory.view_batch %}
+      {% translate "Batch register" as label %}{% include "components/nav_link.html" with route="batches" icon="layers" %}
+    {% endif %}
+    {% translate "Inventory summary" as label %}{% include "components/nav_link.html" with route="inventory_summary" icon="grid" %}
+    {% if perms.inventory.view_batch %}
+      {% if perms.inventory.receive_stock or perms.inventory.issue_stock or perms.inventory.dispose_stock %}
+        <strong class="nav-group">{% translate "Operations" %}</strong>
+        {% if perms.inventory.receive_stock %}
+          {% translate "Receive new lot" as label %}{% include "components/nav_link.html" with route="receive_new" icon="add" %}
+          {% translate "Receive existing lot" as label %}{% include "components/nav_link.html" with route="receive" icon="receive" %}
+        {% endif %}
+        {% if perms.inventory.issue_stock %}{% translate "Stock issue" as label %}{% include "components/nav_link.html" with route="issue" icon="issue" %}{% endif %}
+        {% if perms.inventory.dispose_stock %}{% translate "Disposal" as label %}{% include "components/nav_link.html" with route="dispose" icon="dispose" %}{% endif %}
+      {% endif %}
+    {% endif %}
+    <strong class="nav-group">{% translate "Monitoring" %}</strong>
+    {% translate "Low-stock alerts" as label %}{% include "components/nav_link.html" with route="low_alerts" icon="alert" %}
+    {% if perms.inventory.view_batch %}
+      {% translate "Expiration alerts" as label %}{% include "components/nav_link.html" with route="expiry_alerts" icon="calendar" %}
+      {% if perms.inventory.view_stockmovement %}{% translate "Movement history" as label %}{% include "components/nav_link.html" with route="history" icon="history" %}{% endif %}
+    {% endif %}
+  {% endif %}
+{% else %}
+  {% translate "Sign in" as label %}{% include "components/nav_link.html" with route="login" icon="lock" %}
+{% endif %}{% endwith %}

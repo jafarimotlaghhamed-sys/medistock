@@ -1,0 +1,21 @@
+{% if form.errors %}<div class="feedback error" role="alert" id="form-errors" tabindex="-1">{% load i18n %}<strong>{% translate "Check the form below." %}</strong>{{ form.non_field_errors }}
+{% if stale %}<p>{% translate "Nothing was posted. Check the current balance and review again." %}</p>{% endif %}
+{% for field in form.visible_fields %}{% if field.errors %}<a href="#{{ field.id_for_label }}">{{ field.label }}</a> {% endif %}{% endfor %}
+</div>{% endif %}
+{% load i18n %}
+{% for field in form.hidden_fields %}{{ field }}{% endfor %}
+{% for field in form.visible_fields %}
+<div class="field field-{{ field.name }}">
+  {{ field.label_tag }}
+  {% if credentials %}
+  <div class="credential">
+    {% if field.name == "password" %}{% include "components/icon.html" with name="lock" only %}{% else %}{% include "components/icon.html" with name="user" only %}{% endif %}
+    {{ field }}
+    {% if field.name == "password" %}
+    <button class="icon-button" id="password-toggle" type="button" aria-controls="{{ field.id_for_label }}" aria-pressed="false" aria-label="{% translate 'Show password' %}" hidden>{% include "components/icon.html" with name="eye" only %}</button>
+    {% endif %}
+  </div>
+  {% else %}{{ field }}{% endif %}
+  {% if field.help_text %}<small id="{{ field.auto_id }}_helptext">{{ field.help_text }}</small>{% endif %}{{ field.errors }}
+</div>
+{% endfor %}

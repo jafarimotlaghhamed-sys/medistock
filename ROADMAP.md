@@ -8,11 +8,17 @@
 
 ## v0.4.0 development-stage backend
 
-D1-D3 provide the Django foundation, session authentication and language selection for English, German and Persian. The remaining approved languages require completed catalogs and interface review.
+D1–D3 established the Django foundation, session authentication and language selection for English, German and Persian.
+
+## v0.5.0 release candidate
+
+The [Emerald Nexus candidate](docs/RELEASE_NOTES_0.5.0.md) covers the operational workspace, eleven languages, two local calendars and the independent review. Publication awaits owner acceptance of the [remaining limitations](docs/PACKAGE4_READINESS.md#release-decision) and separate Git and release authorization.
 
 ## Planned work
 
-Department-level inventory, organizational roles, a REST API, web UI, dashboards, deployment and portfolio presentation remain proposals. Timing and acceptance criteria require owner review.
+Priorities for further review include native terminology, spoken screen-reader output, physical devices, Firefox and WebKit. Revisit search performance against a defined larger workload before choosing an index or backend.
+
+Department-level inventory, organizational roles, a REST API, deployment and portfolio presentation remain proposals. Timing and acceptance criteria require owner review.
 
 ## Technical debt
 
@@ -20,7 +26,7 @@ Measure ledger verification memory use on larger offline copies. Retiring legacy
 
 See the [development log](PROJECT_LOG.md) for milestones and the [handoff](docs/HANDOFF.md) for current validation.
 
-## Planned language support
+## Web language support
 
 The approved locales are English (en), German (de), Persian (fa), French (fr), Spanish (es), Italian (it), Portuguese (pt), Arabic (ar), Turkish (tr), Simplified Chinese (zh-hans), and Russian (ru). Persian and Arabic require right-to-left layouts.
 

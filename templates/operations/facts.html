@@ -1,0 +1,5 @@
+<dl class="record-fields">
+  {% for label,c in pairs %}
+    <div class="fact-{{ c.kind }}"><dt>{{ label }}</dt><dd>{% include "operations/value.html" %}</dd></div>
+  {% endfor %}
+</dl>

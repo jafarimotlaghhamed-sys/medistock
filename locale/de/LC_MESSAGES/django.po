@@ -42,3 +42,436 @@ msgstr "Gesperrt"
 
 msgid "No catalog items."
 msgstr "Keine Katalogartikel."
+
+msgid "Workspace"
+msgstr "Arbeitsbereich"
+
+msgid "Synthetic demo"
+msgstr "Demo mit Beispieldaten"
+
+msgid "Preferences"
+msgstr "Einstellungen"
+
+msgid "Appearance"
+msgstr "Darstellung"
+
+msgid "System"
+msgstr "System"
+
+msgid "Light"
+msgstr "Hell"
+
+msgid "Dark"
+msgstr "Dunkel"
+
+msgid "Skip to content"
+msgstr "Zum Inhalt springen"
+
+msgid "Toggle navigation"
+msgstr "Navigation ein- oder ausblenden"
+
+msgid "Quick navigation"
+msgstr "Schnellnavigation"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Inventory"
+msgstr "Bestand"
+
+msgid "Receipt preview"
+msgstr "Vorschau des Wareneingangs"
+
+msgid "Check the form below."
+msgstr "Bitte prüfen Sie die Angaben im Formular."
+
+msgid "This account cannot view the inventory summary."
+msgstr "Dieses Konto hat keinen Zugriff auf die Bestandsübersicht."
+
+msgid "Examination gloves"
+msgstr "Untersuchungshandschuhe"
+
+msgid "Sterile gauze"
+msgstr "Sterile Mullkompressen"
+
+msgid "Surgical masks"
+msgstr "Chirurgische Masken"
+
+msgid "Alcohol wipes"
+msgstr "Alkoholtupfer"
+
+msgid "Medical tape"
+msgstr "Medizinisches Klebeband"
+
+msgid "Cotton swabs"
+msgstr "Wattestäbchen"
+
+msgid "Lot"
+msgstr "Charge"
+
+msgid "Quantity"
+msgstr "Menge"
+
+msgid "Reason"
+msgstr "Grund"
+
+msgid "Inventory overview"
+msgstr "Bestandsüberblick"
+
+msgid "Sample business date"
+msgstr "Stichtag der Beispieldaten"
+
+msgid "Available units"
+msgstr "Verfügbare Einheiten"
+
+msgid "Blocked units"
+msgstr "Gesperrte Einheiten"
+
+msgid "Tracked lots"
+msgstr "Erfasste Chargen"
+
+msgid "Lot overview"
+msgstr "Chargenübersicht"
+
+msgid "View all lots"
+msgstr "Alle Chargen anzeigen"
+
+msgid "Batch register"
+msgstr "Chargenverzeichnis"
+
+msgid "Expiry"
+msgstr "Verfallsdatum"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Pagination"
+msgstr "Seitennavigation"
+
+msgid "Previous"
+msgstr "Zurück"
+
+msgid "Next"
+msgstr "Weiter"
+
+#, python-format
+msgid "Page %(number)s of %(total)s"
+msgstr "Seite %(number)s von %(total)s"
+
+msgid "Use sample values. Previewing a receipt does not change stock."
+msgstr "Verwenden Sie Beispieldaten. Die Vorschau verändert den Bestand nicht."
+
+msgid "Preview ready"
+msgstr "Vorschau erstellt"
+
+msgid "Preview receipt"
+msgstr "Vorschau anzeigen"
+
+msgid "Return to workspace"
+msgstr "Zurück zum Arbeitsbereich"
+
+msgid "Invalid request"
+msgstr "Ungültige Anfrage"
+
+msgid "Access denied"
+msgstr "Zugriff verweigert"
+
+msgid "Page not found"
+msgstr "Seite nicht gefunden"
+
+msgid "Service unavailable"
+msgstr "Dienst nicht verfügbar"
+
+msgid "Form verification failed"
+msgstr "Formularprüfung fehlgeschlagen"
+
+msgid "Medical inventory management"
+msgstr "Medizinische Bestandsverwaltung"
+
+msgid "Show password"
+msgstr "Passwort anzeigen"
+
+msgid "Above minimum"
+msgstr "Über dem Mindestbestand"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "An item with lots cannot be deleted."
+msgstr "Artikel mit Chargen können nicht gelöscht werden."
+
+msgid "Apply"
+msgstr "Anwenden"
+
+msgid "Available after issue"
+msgstr "Verfügbar nach der Ausgabe"
+
+msgid "Batch ID"
+msgstr "Chargen-ID"
+
+msgid "Business date"
+msgstr "Betrieblicher Stichtag"
+
+msgid "Catalog"
+msgstr "Artikelkatalog"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Confirm operation"
+msgstr "Buchung bestätigen"
+
+msgid "Confirmation expired or already used. Check history before starting again."
+msgstr "Die Bestätigung ist abgelaufen oder bereits verwendet. Prüfen Sie vor einem neuen Vorgang den Verlauf."
+
+msgid "Create item"
+msgstr "Artikel anlegen"
+
+msgid "Current balance"
+msgstr "Aktueller Bestand"
+
+msgid "Delete item"
+msgstr "Artikel löschen"
+
+msgid "Depleted"
+msgstr "Aufgebraucht"
+
+msgid "Direction"
+msgstr "Richtung"
+
+msgid "Disposal"
+msgstr "Entsorgung"
+
+msgid "Edit item"
+msgstr "Artikel bearbeiten"
+
+msgid "Expiration alerts"
+msgstr "Verfallswarnungen"
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "Expired units"
+msgstr "Abgelaufene Einheiten"
+
+msgid "Expires today"
+msgstr "Verfällt heute"
+
+msgid "Units expiring today"
+msgstr "Heute verfallende Einheiten"
+
+msgid "Units expiring in the next 30 days"
+msgstr "In den nächsten 30 Tagen verfallende Einheiten"
+
+msgid "FEFO allocation"
+msgstr "FEFO-Zuteilung"
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Inbound"
+msgstr "Zugang"
+
+msgid "Insufficient available stock."
+msgstr "Der verfügbare Bestand reicht nicht aus."
+
+msgid "Invalid preview page."
+msgstr "Ungültige Vorschauseite."
+
+msgid "Inventory changed. Review a new preview."
+msgstr "Der Bestand hat sich geändert. Prüfen Sie eine neue Vorschau."
+
+msgid "Inventory is busy. Review the current state before trying again."
+msgstr "Der Bestand wird gerade bearbeitet. Prüfen Sie vor einem neuen Versuch den aktuellen Stand."
+
+msgid "Item ID already exists."
+msgstr "Diese Artikelkennung ist bereits vergeben."
+
+msgid "Item not found."
+msgstr "Artikel nicht gefunden."
+
+msgid "Lot is ineligible or its balance is insufficient."
+msgstr "Die Charge ist nicht zulässig oder ihr Bestand reicht nicht aus."
+
+msgid "Lot not found."
+msgstr "Charge nicht gefunden."
+
+msgid "Low stock"
+msgstr "Niedriger Bestand"
+
+msgid "Low-stock alerts"
+msgstr "Mindestbestandswarnungen"
+
+msgid "Low-stock items"
+msgstr "Artikel am oder unter Mindestbestand"
+
+msgid "Minimum"
+msgstr "Mindestbestand"
+
+msgid "Movement ID"
+msgstr "Buchungs-ID"
+
+msgid "Movement details"
+msgstr "Buchungsdetails"
+
+msgid "Movement history"
+msgstr "Bewegungsverlauf"
+
+msgid "Movement kind"
+msgstr "Buchungsart"
+
+msgid "Newest first"
+msgstr "Neueste zuerst"
+
+msgid "Next 30 days"
+msgstr "Nächste 30 Tage"
+
+msgid "No matching records."
+msgstr "Keine passenden Datensätze."
+
+msgid "Oldest first"
+msgstr "Älteste zuerst"
+
+msgid "Opening balance"
+msgstr "Anfangsbestand"
+
+msgid "Operation recorded."
+msgstr "Vorgang gespeichert."
+
+msgid "Outbound"
+msgstr "Abgang"
+
+msgid "Outcome unconfirmed. Check inventory and history before any new operation."
+msgstr "Ergebnis unbestätigt. Prüfen Sie Bestand und Verlauf vor jedem neuen Vorgang."
+
+msgid "Positive balances due through the next 30 days, including overdue lots."
+msgstr "Positive Bestände mit Verfall bis einschließlich heute plus 30 Tage, einschließlich überfälliger Chargen."
+
+msgid "Provisional preview"
+msgstr "Vorläufige Vorschau"
+
+msgid "Quantity exceeds lot capacity."
+msgstr "Die Menge überschreitet die Chargenkapazität."
+
+msgid "Receipt is allowed. These units will be blocked."
+msgstr "Zugang zulässig. Diese Einheiten werden gesperrt."
+
+msgid "Receive existing lot"
+msgstr "Zugang zu bestehender Charge"
+
+msgid "Receive new lot"
+msgstr "Neue Charge einbuchen"
+
+msgid "Recent movements"
+msgstr "Letzte Buchungen"
+
+msgid "Recorded at"
+msgstr "Buchungszeitpunkt"
+
+msgid "Recorded by"
+msgstr "Erfasst von"
+
+msgid "Related lots"
+msgstr "Zugehörige Chargen"
+
+msgid "Remaining in lot"
+msgstr "Restbestand der Charge"
+
+msgid "Review operation"
+msgstr "Vorgang prüfen"
+
+msgid "Review the operation before confirming."
+msgstr "Prüfen Sie den Vorgang vor der Bestätigung."
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Search inventory"
+msgstr "Bestand durchsuchen"
+
+msgid "Select a lot"
+msgstr "Charge auswählen"
+
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+msgid "Stock issue"
+msgstr "Warenausgabe"
+
+msgid "Stock receipt"
+msgstr "Wareneingang"
+
+msgid "This lot already exists for the selected item."
+msgstr "Diese Charge existiert bereits für den gewählten Artikel."
+
+msgid "Unclassified"
+msgstr "Nicht klassifiziert"
+
+msgid "Unknown actor"
+msgstr "Unbekannte Person"
+
+msgid "Confirmation applies to all listed pages."
+msgstr "Die Bestätigung gilt für alle aufgeführten Seiten."
+
+msgid "Allocation details"
+msgstr "Zuteilungsdetails"
+
+msgid "Current record"
+msgstr "Aktueller Datensatz"
+
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Enter a valid date in the selected calendar (YYYY-MM-DD)."
+msgstr "Geben Sie ein gültiges Datum im gewählten Kalender ein (JJJJ-MM-TT)."
+
+msgid "Gregorian"
+msgstr "Gregorianisch"
+
+msgid "Hijri (Umm al-Qura)"
+msgstr "Islamisch (Umm al-Qura)"
+
+msgid "Local and Gregorian"
+msgstr "Lokal und gregorianisch"
+
+msgid "Monitoring"
+msgstr "Überwachung"
+
+msgid "Nothing was posted. Check the current balance and review again."
+msgstr "Keine Buchung erfolgt. Prüfen Sie den aktuellen Bestand und erstellen Sie eine neue Vorschau."
+
+msgid "Only lots expiring today or earlier can be disposed of."
+msgstr "Nur heute oder früher abgelaufene Chargen dürfen entsorgt werden."
+
+msgid "Operations"
+msgstr "Vorgänge"
+
+msgid "Outside the local calendar range"
+msgstr "Außerhalb des lokalen Kalenderbereichs"
+
+msgid "Result"
+msgstr "Ergebnis"
+
+msgid "Review"
+msgstr "Prüfung"
+
+msgid "Review the item details before confirming."
+msgstr "Prüfen Sie vor der Bestätigung die Artikeldaten."
+
+msgid "Solar Hijri"
+msgstr "Persischer Sonnenkalender"
+
+msgid "The earliest eligible lots are used first. Review the split before confirming."
+msgstr "Zulässige Chargen mit dem frühesten Verfallsdatum werden zuerst verwendet. Prüfen Sie die Aufteilung vor der Bestätigung."
+
+msgid "Through"
+msgstr "Bis einschließlich"
+
+msgid "Units expiring today or earlier will be blocked."
+msgstr "Heute oder früher abgelaufene Einheiten werden gesperrt."

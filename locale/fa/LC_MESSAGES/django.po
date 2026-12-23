@@ -42,3 +42,436 @@ msgstr "مسدود"
 
 msgid "No catalog items."
 msgstr "کاتالوگ خالی است."
+
+msgid "Workspace"
+msgstr "فضای کار"
+
+msgid "Synthetic demo"
+msgstr "داده‌های آزمایشی"
+
+msgid "Preferences"
+msgstr "تنظیمات"
+
+msgid "Appearance"
+msgstr "ظاهر"
+
+msgid "System"
+msgstr "طبق تنظیم دستگاه"
+
+msgid "Light"
+msgstr "روشن"
+
+msgid "Dark"
+msgstr "تیره"
+
+msgid "Skip to content"
+msgstr "رفتن به محتوای اصلی"
+
+msgid "Toggle navigation"
+msgstr "باز و بسته کردن منوی پیمایش"
+
+msgid "Quick navigation"
+msgstr "دسترسی سریع"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Overview"
+msgstr "نمای کلی"
+
+msgid "Inventory"
+msgstr "موجودی"
+
+msgid "Receipt preview"
+msgstr "پیش‌نمایش دریافت"
+
+msgid "Check the form below."
+msgstr "اطلاعات فرم زیر را بررسی کنید."
+
+msgid "This account cannot view the inventory summary."
+msgstr "این حساب مجوز مشاهدهٔ خلاصهٔ موجودی را ندارد."
+
+msgid "Examination gloves"
+msgstr "دستکش معاینه"
+
+msgid "Sterile gauze"
+msgstr "گاز استریل"
+
+msgid "Surgical masks"
+msgstr "ماسک جراحی"
+
+msgid "Alcohol wipes"
+msgstr "پد الکلی"
+
+msgid "Medical tape"
+msgstr "چسب پزشکی"
+
+msgid "Cotton swabs"
+msgstr "گوش‌پاک‌کن"
+
+msgid "Lot"
+msgstr "سری ساخت"
+
+msgid "Quantity"
+msgstr "تعداد"
+
+msgid "Reason"
+msgstr "دلیل"
+
+msgid "Inventory overview"
+msgstr "نمای کلی موجودی"
+
+msgid "Sample business date"
+msgstr "تاریخ کاری آزمایشی"
+
+msgid "Available units"
+msgstr "موجودی قابل برداشت"
+
+msgid "Blocked units"
+msgstr "موجودی مسدود"
+
+msgid "Tracked lots"
+msgstr "سری‌های ثبت‌شده"
+
+msgid "Lot overview"
+msgstr "نمای کلی سری‌های ساخت"
+
+msgid "View all lots"
+msgstr "مشاهدهٔ همهٔ سری‌ها"
+
+msgid "Batch register"
+msgstr "فهرست سری‌های ساخت"
+
+msgid "Expiry"
+msgstr "تاریخ انقضا"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Pagination"
+msgstr "پیمایش صفحه‌ها"
+
+msgid "Previous"
+msgstr "قبلی"
+
+msgid "Next"
+msgstr "بعدی"
+
+#, python-format
+msgid "Page %(number)s of %(total)s"
+msgstr "صفحهٔ %(number)s از %(total)s"
+
+msgid "Use sample values. Previewing a receipt does not change stock."
+msgstr "از مقادیر ساختگی استفاده کنید. پیش‌نمایش رسید تغییری در موجودی ایجاد نمی‌کند."
+
+msgid "Preview ready"
+msgstr "پیش‌نمایش آماده است"
+
+msgid "Preview receipt"
+msgstr "مشاهدهٔ پیش‌نمایش رسید"
+
+msgid "Return to workspace"
+msgstr "بازگشت به فضای کار"
+
+msgid "Invalid request"
+msgstr "درخواست نامعتبر"
+
+msgid "Access denied"
+msgstr "دسترسی مجاز نیست"
+
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+msgid "Service unavailable"
+msgstr "سرویس در دسترس نیست"
+
+msgid "Form verification failed"
+msgstr "اعتبارسنجی امنیتی فرم ناموفق بود"
+
+msgid "Medical inventory management"
+msgstr "مدیریت موجودی اقلام پزشکی"
+
+msgid "Show password"
+msgstr "نمایش گذرواژه"
+
+msgid "Above minimum"
+msgstr "بالاتر از حداقل"
+
+msgid "All"
+msgstr "همه"
+
+msgid "An item with lots cannot be deleted."
+msgstr "قلم دارای سری ساخت قابل حذف نیست."
+
+msgid "Apply"
+msgstr "اعمال"
+
+msgid "Available after issue"
+msgstr "قابل برداشت پس از خروج"
+
+msgid "Batch ID"
+msgstr "شناسهٔ سری ساخت"
+
+msgid "Business date"
+msgstr "تاریخ کاری"
+
+msgid "Catalog"
+msgstr "کاتالوگ اقلام"
+
+msgid "Category"
+msgstr "دسته‌بندی"
+
+msgid "Confirm operation"
+msgstr "تأیید عملیات"
+
+msgid "Confirmation expired or already used. Check history before starting again."
+msgstr "مهلت تأیید گذشته یا قبلاً استفاده شده است. پیش از شروع دوباره، سابقه را بررسی کنید."
+
+msgid "Create item"
+msgstr "ایجاد قلم"
+
+msgid "Current balance"
+msgstr "ماندهٔ فعلی"
+
+msgid "Delete item"
+msgstr "حذف قلم"
+
+msgid "Depleted"
+msgstr "تمام‌شده"
+
+msgid "Direction"
+msgstr "جهت گردش"
+
+msgid "Disposal"
+msgstr "امحا"
+
+msgid "Edit item"
+msgstr "ویرایش قلم"
+
+msgid "Expiration alerts"
+msgstr "هشدارهای انقضا"
+
+msgid "Expired"
+msgstr "منقضی"
+
+msgid "Expired units"
+msgstr "موجودی منقضی‌شده"
+
+msgid "Expires today"
+msgstr "انقضا در امروز"
+
+msgid "Units expiring today"
+msgstr "موجودی با انقضای امروز"
+
+msgid "Units expiring in the next 30 days"
+msgstr "موجودی با انقضا در ۳۰ روز آینده"
+
+msgid "FEFO allocation"
+msgstr "تخصیص بر اساس نزدیک‌ترین انقضا"
+
+msgid "Filter"
+msgstr "فیلتر"
+
+msgid "Inbound"
+msgstr "ورودی"
+
+msgid "Insufficient available stock."
+msgstr "موجودی قابل برداشت کافی نیست."
+
+msgid "Invalid preview page."
+msgstr "صفحهٔ پیش‌نمایش نامعتبر است."
+
+msgid "Inventory changed. Review a new preview."
+msgstr "وضعیت موجودی تغییر کرده است. پیش‌نمایش تازه را بررسی کنید."
+
+msgid "Inventory is busy. Review the current state before trying again."
+msgstr "موجودی در حال به‌روزرسانی است. پیش از تلاش دوباره وضعیت فعلی را بررسی کنید."
+
+msgid "Item ID already exists."
+msgstr "شناسهٔ قلم قبلاً ثبت شده است."
+
+msgid "Item not found."
+msgstr "قلم پیدا نشد."
+
+msgid "Lot is ineligible or its balance is insufficient."
+msgstr "سری ساخت واجد شرایط نیست یا ماندهٔ کافی ندارد."
+
+msgid "Lot not found."
+msgstr "سری ساخت پیدا نشد."
+
+msgid "Low stock"
+msgstr "موجودی کم"
+
+msgid "Low-stock alerts"
+msgstr "هشدارهای کمبود موجودی"
+
+msgid "Low-stock items"
+msgstr "اقلام در حداقل موجودی یا کمتر"
+
+msgid "Minimum"
+msgstr "حداقل موجودی"
+
+msgid "Movement ID"
+msgstr "شناسهٔ گردش"
+
+msgid "Movement details"
+msgstr "جزئیات گردش"
+
+msgid "Movement history"
+msgstr "تاریخچهٔ گردش"
+
+msgid "Movement kind"
+msgstr "نوع گردش"
+
+msgid "Newest first"
+msgstr "جدیدترین ابتدا"
+
+msgid "Next 30 days"
+msgstr "۳۰ روز آینده"
+
+msgid "No matching records."
+msgstr "رکوردی یافت نشد."
+
+msgid "Oldest first"
+msgstr "قدیمی‌ترین ابتدا"
+
+msgid "Opening balance"
+msgstr "موجودی ابتدای دوره"
+
+msgid "Operation recorded."
+msgstr "عملیات ثبت شد."
+
+msgid "Outbound"
+msgstr "خروجی"
+
+msgid "Outcome unconfirmed. Check inventory and history before any new operation."
+msgstr "نتیجه قطعی نیست. پیش از عملیات جدید، موجودی و سابقه را بررسی کنید."
+
+msgid "Positive balances due through the next 30 days, including overdue lots."
+msgstr "سری‌های دارای مانده با انقضا تا پایان روز سی‌ام آینده، شامل سری‌های منقضی."
+
+msgid "Provisional preview"
+msgstr "پیش‌نمایش موقت"
+
+msgid "Quantity exceeds lot capacity."
+msgstr "تعداد از ظرفیت سری ساخت بیشتر است."
+
+msgid "Receipt is allowed. These units will be blocked."
+msgstr "دریافت مجاز است. این تعداد برای برداشت مسدود خواهد بود."
+
+msgid "Receive existing lot"
+msgstr "دریافت برای سری ساخت موجود"
+
+msgid "Receive new lot"
+msgstr "دریافت سری ساخت جدید"
+
+msgid "Recent movements"
+msgstr "آخرین گردش‌ها"
+
+msgid "Recorded at"
+msgstr "زمان ثبت"
+
+msgid "Recorded by"
+msgstr "ثبت‌کننده"
+
+msgid "Related lots"
+msgstr "سری‌های ساخت مرتبط"
+
+msgid "Remaining in lot"
+msgstr "ماندهٔ سری ساخت"
+
+msgid "Review operation"
+msgstr "بررسی عملیات"
+
+msgid "Review the operation before confirming."
+msgstr "پیش از تأیید، عملیات را بررسی کنید."
+
+msgid "Search"
+msgstr "جست‌وجو"
+
+msgid "Search inventory"
+msgstr "جست‌وجوی موجودی"
+
+msgid "Select a lot"
+msgstr "انتخاب سری ساخت"
+
+msgid "Sort by"
+msgstr "مرتب‌سازی بر اساس"
+
+msgid "Stock issue"
+msgstr "برداشت موجودی"
+
+msgid "Stock receipt"
+msgstr "دریافت موجودی"
+
+msgid "This lot already exists for the selected item."
+msgstr "این سری ساخت قبلاً برای قلم انتخاب‌شده ثبت شده است."
+
+msgid "Unclassified"
+msgstr "طبقه‌بندی‌نشده"
+
+msgid "Unknown actor"
+msgstr "ثبت‌کنندهٔ نامشخص"
+
+msgid "Confirmation applies to all listed pages."
+msgstr "تأیید، تخصیص‌های همهٔ صفحه‌ها را ثبت می‌کند."
+
+msgid "Allocation details"
+msgstr "جزئیات تخصیص"
+
+msgid "Current record"
+msgstr "اطلاعات فعلی"
+
+msgid "Calendar"
+msgstr "تقویم"
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Enter a valid date in the selected calendar (YYYY-MM-DD)."
+msgstr "تاریخ معتبری در تقویم انتخابی وارد کنید (YYYY-MM-DD)."
+
+msgid "Gregorian"
+msgstr "میلادی"
+
+msgid "Hijri (Umm al-Qura)"
+msgstr "هجری قمری (ام‌القری)"
+
+msgid "Local and Gregorian"
+msgstr "محلی و میلادی"
+
+msgid "Monitoring"
+msgstr "پایش"
+
+msgid "Nothing was posted. Check the current balance and review again."
+msgstr "عملیاتی ثبت نشد. ماندهٔ فعلی را بررسی کنید و دوباره پیش‌نمایش بگیرید."
+
+msgid "Only lots expiring today or earlier can be disposed of."
+msgstr "فقط سری‌هایی با تاریخ انقضای امروز یا پیش از آن قابل امحا هستند."
+
+msgid "Operations"
+msgstr "عملیات"
+
+msgid "Outside the local calendar range"
+msgstr "خارج از محدودهٔ تقویم محلی"
+
+msgid "Result"
+msgstr "نتیجه"
+
+msgid "Review"
+msgstr "بازبینی"
+
+msgid "Review the item details before confirming."
+msgstr "مشخصات قلم را پیش از تأیید بررسی کنید."
+
+msgid "Solar Hijri"
+msgstr "هجری شمسی"
+
+msgid "The earliest eligible lots are used first. Review the split before confirming."
+msgstr "ابتدا از سری‌های مجاز با نزدیک‌ترین انقضا برداشت می‌شود. سهم هر سری را پیش از تأیید بررسی کنید."
+
+msgid "Through"
+msgstr "تا پایان"
+
+msgid "Units expiring today or earlier will be blocked."
+msgstr "واحدهایی که امروز یا پیش از آن منقضی می‌شوند مسدود خواهند شد."

@@ -1,11 +1,25 @@
-{% extends "base.html" %}{% load i18n %}
+{% extends "base.html" %}{% load i18n static %}
 {% block title %}{% translate "Sign in" %} | MediStock{% endblock %}
-{% block content %}
-<h1>{% translate "Sign in" %}</h1>
-<form method="post">
-  {% csrf_token %}
-  {{ form.as_p }}
-  <input type="hidden" name="next" value="{{ next }}">
-  <button>{% translate "Sign in" %}</button>
-</form>
+{% block layout %}
+<div class="auth-shell">
+  <div class="auth-scene">
+    {% include "components/brand.html" %}
+    <img class="supply-art" alt="" width="620" height="420" src="{% static 'nexus/supplies.svg' %}">
+    <p>{% translate "Medical inventory management" %}</p>
+  </div>
+  <div class="auth-work">
+    <header class="auth-toolbar">{% include "components/preferences.html" %}</header>
+    <main id="main" class="auth-main" tabindex="-1">
+      <section class="auth-card" aria-labelledby="auth-title">
+        <img class="auth-emblem" alt="" width="44" height="44" src="{% static 'nexus/mark.svg' %}">
+        <h1 id="auth-title">{% translate "Sign in" %}</h1>
+        <form method="post">
+          {% csrf_token %}{% include "components/fields.html" with credentials=True %}
+          <input type="hidden" name="next" value="{{ next }}">
+          <button class="primary auth-submit">{% translate "Sign in" %}{% include "components/icon.html" with name="arrow" only %}</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</div>
 {% endblock %}

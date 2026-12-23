@@ -1,0 +1,1 @@
+{% load stock_display %}<div class="panel metric metric-{{ icon }}"><dt><span class="tile {{ tone }}">{% include "components/icon.html" with name=icon only %}</span><span class="metric-label">{{ label }}</span></dt><dd>{{ value|stock_number }}</dd></div>

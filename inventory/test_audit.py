@@ -143,16 +143,17 @@ class AuditTests(TestCase):
             self.assertContains(page, f'<h1 id="summary-title">{title}</h1>')
             self.assertContains(page, 'role="region" aria-labelledby="summary-title" tabindex="0"')
             self.assertContains(page, '<bdi dir="ltr" class="technical">0001</bdi>')
-            self.assertContains(page, "<td>2</td>", count=2)
+            self.assertContains(page, "<td>۲</td>" if lang == "fa" else "<td>2</td>", count=2)
         self.assertEqual(self.client.post(path).status_code, 405)
         with self.assertNumQueries(1):
             self.assertEqual([(i.pk, i.total_stock) for i in stock.inventory_summary()], [("0001", 2)])
         stock.receive_new_batch(self.item.pk, "0002", 1200, date(2000, 1, 1), "blocked", actor=self.actor)
         for language, total, blocked in (("de", "1.202", "1.200"), ("en", "1,202", "1,200"),
-                                         ("fa", "1202", "1200")):
+                                         ("fa", "۱٬۲۰۲", "۱٬۲۰۰"), ("ar", "١٬٢٠٢", "١٬٢٠٠")):
             self.client.post(reverse("set_language"), {"language": language, "next": path})
             page = self.client.get(path)
-            self.assertContains(page, f"<td>{total}</td><td>2</td><td>{blocked}</td>")
+            available = {"fa": "۲", "ar": "٢"}.get(language, "2")
+            self.assertContains(page, f"<td>{total}</td><td>{available}</td><td>{blocked}</td>")
         stock.receive_new_batch(self.item.pk, "large", stock.MAX_QUANTITY, date(2099, 1, 1),
                                 "synthetic receipt", actor=self.actor)
         self.client.post(reverse("set_language"), {"language": "en", "next": path})

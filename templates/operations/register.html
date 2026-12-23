@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% load i18n stock_display %}{% block title %}{{ heading }} | MediStock{% endblock %}{% block content %}
+<header class="page-header record-title">
+  <h1>{{ heading }}</h1>{% include "operations/actions.html" %}
+</header>
+{% if note %}<p class="subtext">{{ note }}</p>{% endif %}
+{% if day %}<div class="date-range">
+  <p>{% translate "Business date" %} · {% stock_date day %}</p>
+  {% if cutoff %}<p>{% translate "Through" %} · {% stock_date cutoff %}</p>{% endif %}
+</div>{% endif %}
+{% if scope %}
+<div class="date-range">
+  {% for key,label,value in scope %}<p>{{ label }} · {% include "technical_value.html" with value=value only %}</p>{% endfor %}
+  <a class="button" href="{{ request.path }}">{% translate "All" %} · {{ heading }}</a>
+</div>
+{% endif %}
+<form class="panel register-tools" method="get">
+{% for key,label,value in scope %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
+<label>{% translate "Search" %}<input type="search" name="q" value="{{ query }}"></label>
+<label>{% translate "Filter" %}<select name="filter"><option value="">{% translate "All" %}</option>{% for key,label in filters %}<option value="{{ key }}"{% if key == request.GET.filter %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+<label>{% translate "Sort by" %}<select name="sort">{% for key,label in sorts %}<option value="{{ key }}"{% if key == request.GET.sort %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label><button class="primary">{% include "components/icon.html" with name="search" only %}{% translate "Apply" %}</button></form>
+<section class="panel">{% include "operations/table.html" %}{% include "components/pagination.html" %}</section>{% endblock %}

@@ -1,0 +1,11 @@
+{% load i18n stock_display %}<div class="stock-table" role="region" aria-labelledby="lots-title" tabindex="0">
+<table class="lots" role="table" aria-labelledby="lots-title">
+  <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">{% translate "Item name" %}</th><th role="columnheader" scope="col">{% translate "Lot" %}</th><th role="columnheader" scope="col">{% translate "Expiry" %}</th><th role="columnheader" scope="col">{% translate "Quantity" %}</th><th role="columnheader" scope="col">{% translate "Status" %}</th></tr></thead>
+  <tbody role="rowgroup">{% for row in lots %}<tr role="row">
+    <th role="rowheader" scope="row"><bdi>{{ row.name }}</bdi><br><span class="subtext">{% include "technical_value.html" with value=row.item only %}</span></th>
+    <td role="cell"><span class="cell-label" aria-hidden="true">{% translate "Lot" %}</span>{% include "technical_value.html" with value=row.lot only %}</td>
+    <td role="cell"><span class="cell-label" aria-hidden="true">{% translate "Expiry" %}</span>{% stock_date row.expiry %}</td>
+    <td role="cell" class="units"><span class="cell-label" aria-hidden="true">{% translate "Quantity" %}</span>{{ row.units|stock_number }}</td>
+    <td role="cell"><span class="cell-label" aria-hidden="true">{% translate "Status" %}</span>{% if row.blocked %}<span class="status warning">{% translate "Blocked" %}</span>{% else %}<span class="status">{% translate "Available" %}</span>{% endif %}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>

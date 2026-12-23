@@ -1,0 +1,4 @@
+{% load i18n static %}{% get_current_language as language %}{% get_current_language_bidi as rtl %}<!doctype html>
+<html lang="{{ language }}" dir="{% if rtl %}rtl{% else %}ltr{% endif %}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ heading }} | MediStock</title><link rel="stylesheet" href="{% static 'nexus/workspace.css' %}"><script src="{% static 'nexus/workspace.js' %}" defer></script></head>
+<body><main class="panel error-page">{% include "components/brand.html" %}<p>{{ code }}</p><h1>{{ heading }}</h1><a href="/">{% translate "Return to workspace" %}</a></main></body></html>

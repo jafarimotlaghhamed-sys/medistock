@@ -279,3 +279,34 @@ The owner reported passes for explicit discovery, implicit skill use, a document
 ## 2026-12-18 — Task 12G, owner acceptance
 
 The owner accepted PASS WITH LIMITATIONS and authorized a pull request for the development tooling. The Task 12F evidence and its original scope remain the basis for acceptance.
+
+## 2026-12-19 — Task 12H closure
+
+PR #11 merged into main at `fd033192e070bd2fd3ada46ddc553ec9631512ee` with the reviewed tree. Task 12 closed with the owner's PASS WITH LIMITATIONS verdict. D21's dedicated independent pre-release audit starts with application v0.5.0. The [handoff](docs/HANDOFF.md) preserves the evidence boundaries and the starting point for Task 14 planning.
+
+## 2026-12-19 — Tasks 14A–C, Emerald Nexus frontend foundation
+
+Recovered the original brief, feature checkout, baseline test evidence and protected-file digests. The fourteen-workflow matrix distinguishes existing services, current web access and future integration. The synthetic review server and the Django application share local assets and templates. Resumption connected invalid language submissions to the localized 400 page, added row headers to the live summary and verified focus on a successful receipt preview. The final synthetic suites passed 186 CLI and 54 Django tests. Browser, translation and accessibility evidence is in the [frontend contract](docs/FRONTEND.md). Package 1 is ready for owner review with human screen-reader and device verification outstanding. Package 2 requires the owner's decision.
+
+
+## 2026-12-19 — Controlled development autonomy
+
+The owner authorized routine reversible operations within explicitly approved tasks. The local project instructions and D23 preserve separate authority for sensitive changes, Git integration and publication. Host approval controls remain independently enforced. Package 1 remains ready for owner review.
+
+## 2026-12-20 — Task 14C.1 visual refinement and acceptance checks
+
+Resumed the dedicated login, brand, dashboard and responsive lot presentation at the interrupted browser check. The final browser run covered 84 locale, theme and width combinations and exited 0 after the German precision, zoom and keyboard checks. The isolated final application passed 186 CLI and 55 Django tests. Both translation catalogs reproduced exactly. The [frontend review](docs/FRONTEND.md#task-14c1-final-review--2026-12-20) records the asset cost, measurements and remaining device and assistive-technology limits. Engineering verdict: **PASS WITH LIMITATIONS**, pending owner visual review before Package 2.
+
+## 2026-12-21 — Package 2, Task 14D and 14E
+
+Recovered the owner brief and the working dashboard, registers, operation forms, shared FEFO planner and session-backed confirmation protocol. Review fixed Unicode search, whitespace-only catalog metadata, changed item identity after preview, multi-page allocation disclosure, command layout and Persian quantity presentation. The final suite passed 186 CLI and 68 Django tests. Chrome completed a genuine two-tab stale issue followed by a fresh multi-lot issue; all seven movements reconciled with exact balances. A matched local measurement put the first catalog, lot and history pages at six SELECTs each. See the [operational review](docs/FRONTEND.md#package-2-operational-review) for timings, sizes, device limitations and evidence. Six protected files matched their starting digests. Engineering verdict **PASS WITH LIMITATIONS**. The next decision belongs to the owner.
+
+## 2026-12-22 — Package 3 and preparation for Package 4
+
+Recovered the accepted Package 2 application and used the owner-approved unified instruction for 14F, 14G and the design and calendar addendum. Refined the workspace and command dialog, activated eleven languages and added bounded dual dates with Gregorian normalization. Cross-source disagreement limited the supported lunar years to 1402–1500 AH. Rechecked login validity inside the transaction and invalidated rejected stale tickets to prevent their reuse after a balance returns to its former value.
+
+The isolated implementation passed 186 CLI and 80 Django tests. Chrome covered 1,309 operational combinations and 77 sign-in checks. Seven movements reconciled and six protected digests matched. The [evidence](docs/FRONTEND.md#package-3-operational-review) includes measurements at 100, 1,000 and 10,000 items. Engineering verdict **PASS WITH LIMITATIONS**, pending owner review of visuals, native language and manual accessibility and device limits. The [draft inventory and review guide](docs/PACKAGE4_READINESS.md) prepare a separate D21 session. No new dependency, permanent lesson, Git integration or release.
+
+## 2026-12-23 — Package 4 / Task 14H
+
+Completed the interrupted independent D21 assessment on the preserved initial source. Corrected ten confirmed findings, including transaction-time session revocation and visually ambiguous identifiers. The final implementation passed 186 CLI and 89 Django tests with synthetic data. Chrome and Edge reconciled all seven movements in separate runs. See the [release decision](docs/PACKAGE4_READINESS.md#release-decision) and [operational evidence](docs/FRONTEND.md#release-verification). Adopted owner-approved lightweight reporting under D26. Owner acceptance of the stated limitations and explicit publication authority remain pending.

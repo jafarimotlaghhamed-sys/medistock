@@ -1,36 +1,41 @@
-{% load i18n %}{% get_current_language as language %}{% get_current_language_bidi as rtl %}<!doctype html>
+{% load i18n static %}{% get_current_language as language %}{% get_current_language_bidi as rtl %}<!doctype html>
 <html lang="{{ language }}" dir="{% if rtl %}rtl{% else %}ltr{% endif %}">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}MediStock{% endblock %}</title>
-  <style>
-    body { font: 1.1rem/1.6 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding-inline: 1rem; }
-    header { border-block-end: 1px solid #aaa; padding-block-end: 1rem; }
-    input, select, button { font: inherit; }
-    .technical { direction: ltr; unicode-bidi: isolate; }
-    .errorlist { color: #962921; }
-    main { overflow-wrap: anywhere; }
-    .stock-table { overflow-x: auto; }
-    .stock-table table { width: 100%; }
-    .stock-table th, .stock-table td { padding-inline: .2rem; text-align: start; }
-    .stock-table th { overflow-wrap: normal; hyphens: auto; }
-    .stock-table td:not(:nth-child(2)) { white-space: nowrap; }
-  </style>
+  <link rel="icon" href="{% static 'nexus/mark.svg' %}" type="image/svg+xml">
+  <link rel="stylesheet" href="{% static 'nexus/workspace.css' %}">
+  <script src="{% static 'nexus/workspace.js' %}" defer></script>
 </head>
 <body>
-<header>
-  <strong lang="en" dir="ltr">MediStock</strong>
-  <form method="post" action="{% url 'set_language' %}">
-    {% csrf_token %}
-    <input type="hidden" name="next" value="{{ request.get_full_path }}">
-    <label for="language">{% translate "Language" %}</label>
-    <select name="language" id="language">
-      {% get_available_languages as languages %}
-      {% for code, name in languages %}<option lang="{{ code }}" value="{{ code }}"{% if code == language %} selected{% endif %}>{{ name }}</option>{% endfor %}
-    </select>
-    <button>{% translate "Apply language" %}</button>
-  </form>
-</header>
-<main>{% block content %}{% endblock %}</main>
+<a class="skip" href="#main">{% translate "Skip to content" %}</a>
+{% block layout %}
+<div class="shell">
+  <header class="topbar">
+    <button class="icon-button" id="nav-toggle" aria-controls="sidebar" aria-expanded="true" aria-label="{% translate 'Toggle navigation' %}" hidden>{% include "components/icon.html" with name="menu" only %}</button>
+    <div class="workspace-context">
+      <span class="workspace-label">{% translate "Workspace" %}</span>
+      <span class="compact-brand">{% include "components/brand.html" %}</span>
+      {% if demo %}<span class="demo-label">{% translate "Synthetic demo" %}</span>{% endif %}
+    </div>
+    <div class="tools">
+      <button id="quick-open" aria-keyshortcuts="Control+k Meta+k" class="icon-button" aria-label="{% translate 'Quick navigation' %}" hidden>{% include "components/icon.html" with name="search" only %}<kbd>Ctrl K</kbd></button>
+      {% include "components/preferences.html" %}
+    </div>
+  </header>
+  <aside class="sidebar" id="sidebar">
+    {% include "components/brand.html" %}
+    <nav class="navigation" aria-label="{% translate 'Workspace' %}">{% include "components/navigation.html" %}</nav>
+    {% if user.is_authenticated %}<form class="sign-out" action="{% url 'logout' %}" method="post">{% csrf_token %}<button>{% include "components/icon.html" with name="logout" only %}{% translate "Sign out" %}</button></form>{% endif %}
+  </aside>
+  <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+</div>
+<dialog id="quick-dialog" aria-labelledby="quick-title">
+  <div class="panel-heading"><h2 id="quick-title">{% translate "Quick navigation" %}</h2><form method="dialog"><button class="icon-button" aria-label="{% translate 'Close' %}">{% include "components/icon.html" with name="close" only %}</button></form></div>
+  {% if user.is_authenticated and perms.inventory.view_catalogitem %}
+  <form class="register-tools" action="{% url 'catalog' %}" method="get"><label>{% translate "Search inventory" %}<input type="search" name="q"></label><button>{% translate "Search" %}</button></form>
+  {% endif %}
+  <nav class="quick-links" aria-labelledby="quick-title">{% include "components/navigation.html" %}</nav>
+</dialog>
+{% endblock %}
 </body></html>
