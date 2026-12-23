@@ -1,0 +1,476 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+msgid "Language"
+msgstr "Lingua"
+
+msgid "Apply language"
+msgstr "Applica lingua"
+
+msgid "Sign in"
+msgstr "Accedi"
+
+msgid "Account home"
+msgstr "Pagina dell’account"
+
+msgid "Signed in as"
+msgstr "Accesso effettuato come"
+
+msgid "Sign out"
+msgstr "Esci"
+
+msgid "Inventory summary"
+msgstr "Riepilogo scorte"
+
+msgid "Item ID"
+msgstr "ID articolo"
+
+msgid "Item name"
+msgstr "Nome articolo"
+
+msgid "Total"
+msgstr "Totale"
+
+msgid "Available"
+msgstr "Disponibile"
+
+msgid "Blocked"
+msgstr "Bloccato"
+
+msgid "No catalog items."
+msgstr "Il catalogo è vuoto."
+
+msgid "Workspace"
+msgstr "Area di lavoro"
+
+msgid "Synthetic demo"
+msgstr "Demo con dati fittizi"
+
+msgid "Preferences"
+msgstr "Preferenze"
+
+msgid "Appearance"
+msgstr "Aspetto"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "Light"
+msgstr "Chiaro"
+
+msgid "Dark"
+msgstr "Scuro"
+
+msgid "Skip to content"
+msgstr "Vai al contenuto"
+
+msgid "Toggle navigation"
+msgstr "Mostra o nascondi la navigazione"
+
+msgid "Quick navigation"
+msgstr "Navigazione rapida"
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Overview"
+msgstr "Panoramica"
+
+msgid "Inventory"
+msgstr "Inventario"
+
+msgid "Receipt preview"
+msgstr "Anteprima del carico"
+
+msgid "Check the form below."
+msgstr "Controlla il modulo qui sotto."
+
+msgid "This account cannot view the inventory summary."
+msgstr "Questo account non può vedere il riepilogo delle scorte."
+
+msgid "Examination gloves"
+msgstr "Guanti da esame"
+
+msgid "Sterile gauze"
+msgstr "Garza sterile"
+
+msgid "Surgical masks"
+msgstr "Mascherine chirurgiche"
+
+msgid "Alcohol wipes"
+msgstr "Salviette imbevute di alcol"
+
+msgid "Medical tape"
+msgstr "Cerotto in rotolo"
+
+msgid "Cotton swabs"
+msgstr "Bastoncini di cotone"
+
+msgid "Lot"
+msgstr "Lotto"
+
+msgid "Quantity"
+msgstr "Quantità"
+
+msgid "Reason"
+msgstr "Motivo"
+
+msgid "Inventory overview"
+msgstr "Panoramica delle scorte"
+
+msgid "Sample business date"
+msgstr "Data operativa di esempio"
+
+msgid "Available units"
+msgstr "Unità disponibili"
+
+msgid "Blocked units"
+msgstr "Unità bloccate"
+
+msgid "Tracked lots"
+msgstr "Lotti monitorati"
+
+msgid "Lot overview"
+msgstr "Panoramica dei lotti"
+
+msgid "View all lots"
+msgstr "Vedi tutti i lotti"
+
+msgid "Batch register"
+msgstr "Registro dei lotti"
+
+msgid "Expiry"
+msgstr "Scadenza"
+
+msgid "Status"
+msgstr "Stato"
+
+msgid "Pagination"
+msgstr "Paginazione"
+
+msgid "Previous"
+msgstr "Precedente"
+
+msgid "Next"
+msgstr "Successiva"
+
+msgid "Page %(number)s of %(total)s"
+msgstr "Pagina %(number)s di %(total)s"
+
+msgid "Use sample values. Previewing a receipt does not change stock."
+msgstr "Usa dati fittizi. L’anteprima del carico non modifica le scorte."
+
+msgid "Preview ready"
+msgstr "Anteprima pronta"
+
+msgid "Preview receipt"
+msgstr "Anteprima del carico"
+
+msgid "Return to workspace"
+msgstr "Torna all’area di lavoro"
+
+msgid "Invalid request"
+msgstr "Richiesta non valida"
+
+msgid "Access denied"
+msgstr "Accesso negato"
+
+msgid "Page not found"
+msgstr "Pagina non trovata"
+
+msgid "Service unavailable"
+msgstr "Servizio non disponibile"
+
+msgid "Form verification failed"
+msgstr "Verifica del modulo non riuscita"
+
+msgid "Medical inventory management"
+msgstr "Gestione delle scorte sanitarie"
+
+msgid "Show password"
+msgstr "Mostra password"
+
+msgid "Above minimum"
+msgstr "Sopra il minimo"
+
+msgid "All"
+msgstr "Tutti"
+
+msgid "An item with lots cannot be deleted."
+msgstr "Non è possibile eliminare un articolo con lotti."
+
+msgid "Apply"
+msgstr "Applica"
+
+msgid "Available after issue"
+msgstr "Disponibilità dopo il prelievo"
+
+msgid "Batch ID"
+msgstr "ID lotto"
+
+msgid "Business date"
+msgstr "Data operativa"
+
+msgid "Catalog"
+msgstr "Catalogo"
+
+msgid "Category"
+msgstr "Categoria"
+
+msgid "Confirm operation"
+msgstr "Conferma operazione"
+
+msgid "Confirmation expired or already used. Check history before starting again."
+msgstr "Conferma scaduta o già utilizzata. Controlla la cronologia prima di ricominciare."
+
+msgid "Create item"
+msgstr "Crea articolo"
+
+msgid "Current balance"
+msgstr "Giacenza attuale"
+
+msgid "Delete item"
+msgstr "Elimina articolo"
+
+msgid "Depleted"
+msgstr "Esaurito"
+
+msgid "Direction"
+msgstr "Direzione"
+
+msgid "Disposal"
+msgstr "Smaltimento"
+
+msgid "Edit item"
+msgstr "Modifica articolo"
+
+msgid "Expiration alerts"
+msgstr "Avvisi di scadenza"
+
+msgid "Expired"
+msgstr "Scaduto"
+
+msgid "Expired units"
+msgstr "Unità scadute"
+
+msgid "Expires today"
+msgstr "Scade oggi"
+
+msgid "Units expiring today"
+msgstr "Unità in scadenza oggi"
+
+msgid "Units expiring in the next 30 days"
+msgstr "Unità in scadenza nei prossimi 30 giorni"
+
+msgid "FEFO allocation"
+msgstr "Assegnazione FEFO"
+
+msgid "Filter"
+msgstr "Filtro"
+
+msgid "Inbound"
+msgstr "Entrata"
+
+msgid "Insufficient available stock."
+msgstr "Scorte disponibili insufficienti."
+
+msgid "Invalid preview page."
+msgstr "Pagina di anteprima non valida."
+
+msgid "Inventory changed. Review a new preview."
+msgstr "Le scorte sono cambiate. Verifica una nuova anteprima."
+
+msgid "Inventory is busy. Review the current state before trying again."
+msgstr "Inventario occupato. Verifica lo stato attuale prima di riprovare."
+
+msgid "Item ID already exists."
+msgstr "L’ID articolo esiste già."
+
+msgid "Item not found."
+msgstr "Articolo non trovato."
+
+msgid "Lot is ineligible or its balance is insufficient."
+msgstr "Lotto non idoneo o giacenza insufficiente."
+
+msgid "Lot not found."
+msgstr "Lotto non trovato."
+
+msgid "Low stock"
+msgstr "Scorte basse"
+
+msgid "Low-stock alerts"
+msgstr "Avvisi di scorte basse"
+
+msgid "Low-stock items"
+msgstr "Articoli con scorte basse"
+
+msgid "Minimum"
+msgstr "Minimo"
+
+msgid "Movement ID"
+msgstr "ID movimento"
+
+msgid "Movement details"
+msgstr "Dettagli del movimento"
+
+msgid "Movement history"
+msgstr "Cronologia movimenti"
+
+msgid "Movement kind"
+msgstr "Tipo di movimento"
+
+msgid "Newest first"
+msgstr "Prima i più recenti"
+
+msgid "Next 30 days"
+msgstr "Prossimi 30 giorni"
+
+msgid "No matching records."
+msgstr "Nessun risultato."
+
+msgid "Oldest first"
+msgstr "Prima i meno recenti"
+
+msgid "Opening balance"
+msgstr "Giacenza iniziale"
+
+msgid "Operation recorded."
+msgstr "Operazione registrata."
+
+msgid "Outbound"
+msgstr "Uscita"
+
+msgid "Outcome unconfirmed. Check inventory and history before any new operation."
+msgstr "Esito non confermato. Controlla scorte e cronologia prima di altre operazioni."
+
+msgid "Positive balances due through the next 30 days, including overdue lots."
+msgstr "Lotti con giacenza positiva già scaduti o in scadenza entro 30 giorni."
+
+msgid "Provisional preview"
+msgstr "Anteprima provvisoria"
+
+msgid "Quantity exceeds lot capacity."
+msgstr "La quantità supera la capacità del lotto."
+
+msgid "Receipt is allowed. These units will be blocked."
+msgstr "Carico consentito. Queste unità saranno bloccate."
+
+msgid "Receive existing lot"
+msgstr "Carica lotto esistente"
+
+msgid "Receive new lot"
+msgstr "Carica nuovo lotto"
+
+msgid "Recent movements"
+msgstr "Movimenti recenti"
+
+msgid "Recorded at"
+msgstr "Data di registrazione"
+
+msgid "Recorded by"
+msgstr "Registrato da"
+
+msgid "Related lots"
+msgstr "Lotti associati"
+
+msgid "Remaining in lot"
+msgstr "Residuo del lotto"
+
+msgid "Review operation"
+msgstr "Verifica operazione"
+
+msgid "Review the operation before confirming."
+msgstr "Verifica l’operazione prima di confermare."
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Search inventory"
+msgstr "Cerca nell’inventario"
+
+msgid "Select a lot"
+msgstr "Seleziona un lotto"
+
+msgid "Sort by"
+msgstr "Ordina per"
+
+msgid "Stock issue"
+msgstr "Prelievo"
+
+msgid "Stock receipt"
+msgstr "Carico di magazzino"
+
+msgid "This lot already exists for the selected item."
+msgstr "Il lotto esiste già per l’articolo selezionato."
+
+msgid "Unclassified"
+msgstr "Non classificato"
+
+msgid "Unknown actor"
+msgstr "Operatore sconosciuto"
+
+msgid "Confirmation applies to all listed pages."
+msgstr "La conferma vale per tutte le pagine elencate."
+
+msgid "Allocation details"
+msgstr "Dettagli dell’assegnazione"
+
+msgid "Current record"
+msgstr "Dati attuali"
+
+msgid "Calendar"
+msgstr "Calendario"
+
+msgid "Details"
+msgstr "Dettagli"
+
+msgid "Enter a valid date in the selected calendar (YYYY-MM-DD)."
+msgstr "Inserisci una data valida nel calendario selezionato (AAAA-MM-GG)."
+
+msgid "Gregorian"
+msgstr "Gregoriano"
+
+msgid "Hijri (Umm al-Qura)"
+msgstr "Islamico (Umm al-Qura)"
+
+msgid "Local and Gregorian"
+msgstr "Locale e gregoriano"
+
+msgid "Monitoring"
+msgstr "Monitoraggio"
+
+msgid "Nothing was posted. Check the current balance and review again."
+msgstr "Nessun movimento registrato. Controlla la giacenza e verifica di nuovo."
+
+msgid "Only lots expiring today or earlier can be disposed of."
+msgstr "È possibile smaltire solo lotti scaduti o in scadenza oggi."
+
+msgid "Operations"
+msgstr "Operazioni"
+
+msgid "Outside the local calendar range"
+msgstr "Data fuori dall’intervallo del calendario locale"
+
+msgid "Result"
+msgstr "Risultato"
+
+msgid "Review"
+msgstr "Verifica"
+
+msgid "Review the item details before confirming."
+msgstr "Controlla i dati dell’articolo prima di confermare."
+
+msgid "Solar Hijri"
+msgstr "Persiano solare"
+
+msgid "The earliest eligible lots are used first. Review the split before confirming."
+msgstr "I lotti idonei con la scadenza più vicina vengono usati per primi. Verifica la ripartizione prima di confermare."
+
+msgid "Through"
+msgstr "Fino al"
+
+msgid "Units expiring today or earlier will be blocked."
+msgstr "Le unità scadute o in scadenza oggi saranno bloccate."

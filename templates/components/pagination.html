@@ -1,0 +1,5 @@
+{% load i18n l10n stock_display %}{% if page.has_other_pages %}<nav class="pager" aria-label="{% translate 'Pagination' %}">
+  {% if page.has_previous %}<a class="button" href="{% querystring page=page.previous_page_number|unlocalize %}">{% translate "Previous" %}</a>{% endif %}
+  <span>{% blocktranslate with number=page.number|stock_number total=page.paginator.num_pages|stock_number %}Page {{ number }} of {{ total }}{% endblocktranslate %}</span>
+  {% if page.has_next %}<a class="button" href="{% querystring page=page.next_page_number|unlocalize %}">{% translate "Next" %}</a>{% endif %}
+</nav>{% endif %}

@@ -1,0 +1,476 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Apply language"
+msgstr "Dili uygula"
+
+msgid "Sign in"
+msgstr "Oturum aç"
+
+msgid "Account home"
+msgstr "Hesap ana sayfası"
+
+msgid "Signed in as"
+msgstr "Oturum açan kullanıcı"
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "Inventory summary"
+msgstr "Stok özeti"
+
+msgid "Item ID"
+msgstr "Ürün kimliği"
+
+msgid "Item name"
+msgstr "Ürün adı"
+
+msgid "Total"
+msgstr "Toplam"
+
+msgid "Available"
+msgstr "Kullanılabilir"
+
+msgid "Blocked"
+msgstr "Blokeli"
+
+msgid "No catalog items."
+msgstr "Katalogda ürün yok."
+
+msgid "Workspace"
+msgstr "Çalışma alanı"
+
+msgid "Synthetic demo"
+msgstr "Kurgusal verilerle demo"
+
+msgid "Preferences"
+msgstr "Tercihler"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Skip to content"
+msgstr "İçeriğe geç"
+
+msgid "Toggle navigation"
+msgstr "Gezinme menüsünü aç veya kapat"
+
+msgid "Quick navigation"
+msgstr "Hızlı gezinme"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Overview"
+msgstr "Genel bakış"
+
+msgid "Inventory"
+msgstr "Stok"
+
+msgid "Receipt preview"
+msgstr "Mal kabul önizlemesi"
+
+msgid "Check the form below."
+msgstr "Aşağıdaki formu kontrol edin."
+
+msgid "This account cannot view the inventory summary."
+msgstr "Bu hesap stok özetini görüntüleyemez."
+
+msgid "Examination gloves"
+msgstr "Muayene eldiveni"
+
+msgid "Sterile gauze"
+msgstr "Steril gazlı bez"
+
+msgid "Surgical masks"
+msgstr "Cerrahi maske"
+
+msgid "Alcohol wipes"
+msgstr "Alkollü mendil"
+
+msgid "Medical tape"
+msgstr "Tıbbi bant"
+
+msgid "Cotton swabs"
+msgstr "Pamuklu çubuk"
+
+msgid "Lot"
+msgstr "Parti numarası"
+
+msgid "Quantity"
+msgstr "Miktar"
+
+msgid "Reason"
+msgstr "Gerekçe"
+
+msgid "Inventory overview"
+msgstr "Stok durumuna genel bakış"
+
+msgid "Sample business date"
+msgstr "Örnek işlem tarihi"
+
+msgid "Available units"
+msgstr "Kullanılabilir birim"
+
+msgid "Blocked units"
+msgstr "Blokeli birim"
+
+msgid "Tracked lots"
+msgstr "İzlenen partiler"
+
+msgid "Lot overview"
+msgstr "Parti özeti"
+
+msgid "View all lots"
+msgstr "Tüm partileri görüntüle"
+
+msgid "Batch register"
+msgstr "Parti kayıtları"
+
+msgid "Expiry"
+msgstr "Son kullanma tarihi"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Pagination"
+msgstr "Sayfalar"
+
+msgid "Previous"
+msgstr "Önceki"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Page %(number)s of %(total)s"
+msgstr "Sayfa %(number)s / %(total)s"
+
+msgid "Use sample values. Previewing a receipt does not change stock."
+msgstr "Örnek değerler kullanın. Mal kabul önizlemesi stoku değiştirmez."
+
+msgid "Preview ready"
+msgstr "Önizleme hazır"
+
+msgid "Preview receipt"
+msgstr "Mal kabulünü önizle"
+
+msgid "Return to workspace"
+msgstr "Çalışma alanına dön"
+
+msgid "Invalid request"
+msgstr "Geçersiz istek"
+
+msgid "Access denied"
+msgstr "Erişim reddedildi"
+
+msgid "Page not found"
+msgstr "Sayfa bulunamadı"
+
+msgid "Service unavailable"
+msgstr "Hizmet kullanılamıyor"
+
+msgid "Form verification failed"
+msgstr "Form doğrulanamadı"
+
+msgid "Medical inventory management"
+msgstr "Tıbbi stok yönetimi"
+
+msgid "Show password"
+msgstr "Parolayı göster"
+
+msgid "Above minimum"
+msgstr "Asgari düzeyin üzerinde"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "An item with lots cannot be deleted."
+msgstr "Partisi olan ürün silinemez."
+
+msgid "Apply"
+msgstr "Uygula"
+
+msgid "Available after issue"
+msgstr "Çıkıştan sonra kullanılabilir miktar"
+
+msgid "Batch ID"
+msgstr "Parti kimliği"
+
+msgid "Business date"
+msgstr "İşlem tarihi"
+
+msgid "Catalog"
+msgstr "Katalog"
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "Confirm operation"
+msgstr "İşlemi onayla"
+
+msgid "Confirmation expired or already used. Check history before starting again."
+msgstr "Onayın süresi dolmuş veya onay zaten kullanılmış. Yeniden başlamadan önce geçmişi kontrol edin."
+
+msgid "Create item"
+msgstr "Ürün ekle"
+
+msgid "Current balance"
+msgstr "Mevcut bakiye"
+
+msgid "Delete item"
+msgstr "Ürünü sil"
+
+msgid "Depleted"
+msgstr "Tükendi"
+
+msgid "Direction"
+msgstr "Yön"
+
+msgid "Disposal"
+msgstr "İmha"
+
+msgid "Edit item"
+msgstr "Ürünü düzenle"
+
+msgid "Expiration alerts"
+msgstr "Son kullanma tarihi uyarıları"
+
+msgid "Expired"
+msgstr "Süresi dolmuş"
+
+msgid "Expired units"
+msgstr "Süresi dolmuş birimler"
+
+msgid "Expires today"
+msgstr "Bugün sona eriyor"
+
+msgid "Units expiring today"
+msgstr "Süresi bugün dolan birimler"
+
+msgid "Units expiring in the next 30 days"
+msgstr "Süresi önümüzdeki 30 gün içinde dolacak birimler"
+
+msgid "FEFO allocation"
+msgstr "FEFO dağılımı"
+
+msgid "Filter"
+msgstr "Filtre"
+
+msgid "Inbound"
+msgstr "Giriş"
+
+msgid "Insufficient available stock."
+msgstr "Kullanılabilir stok yetersiz."
+
+msgid "Invalid preview page."
+msgstr "Geçersiz önizleme sayfası."
+
+msgid "Inventory changed. Review a new preview."
+msgstr "Stok değişti. Yeni bir önizlemeyi inceleyin."
+
+msgid "Inventory is busy. Review the current state before trying again."
+msgstr "Stok güncelleniyor. Tekrar denemeden önce mevcut durumu kontrol edin."
+
+msgid "Item ID already exists."
+msgstr "Ürün kimliği zaten var."
+
+msgid "Item not found."
+msgstr "Ürün bulunamadı."
+
+msgid "Lot is ineligible or its balance is insufficient."
+msgstr "Parti uygun değil veya bakiyesi yetersiz."
+
+msgid "Lot not found."
+msgstr "Parti bulunamadı."
+
+msgid "Low stock"
+msgstr "Düşük stok"
+
+msgid "Low-stock alerts"
+msgstr "Düşük stok uyarıları"
+
+msgid "Low-stock items"
+msgstr "Stoku azalan ürünler"
+
+msgid "Minimum"
+msgstr "Asgari miktar"
+
+msgid "Movement ID"
+msgstr "Hareket kimliği"
+
+msgid "Movement details"
+msgstr "Hareket ayrıntıları"
+
+msgid "Movement history"
+msgstr "Hareket geçmişi"
+
+msgid "Movement kind"
+msgstr "Hareket türü"
+
+msgid "Newest first"
+msgstr "Önce en yeni"
+
+msgid "Next 30 days"
+msgstr "Önümüzdeki 30 gün"
+
+msgid "No matching records."
+msgstr "Eşleşen kayıt yok."
+
+msgid "Oldest first"
+msgstr "Önce en eski"
+
+msgid "Opening balance"
+msgstr "Açılış bakiyesi"
+
+msgid "Operation recorded."
+msgstr "İşlem kaydedildi."
+
+msgid "Outbound"
+msgstr "Çıkış"
+
+msgid "Outcome unconfirmed. Check inventory and history before any new operation."
+msgstr "Sonuç doğrulanamadı. Yeni bir işlemden önce stoku ve geçmişi kontrol edin."
+
+msgid "Positive balances due through the next 30 days, including overdue lots."
+msgstr "Süresi dolan veya önümüzdeki 30 gün içinde dolacak, bakiyesi pozitif partiler."
+
+msgid "Provisional preview"
+msgstr "Geçici önizleme"
+
+msgid "Quantity exceeds lot capacity."
+msgstr "Miktar parti kapasitesini aşıyor."
+
+msgid "Receipt is allowed. These units will be blocked."
+msgstr "Mal kabulüne izin veriliyor. Bu birimler bloke edilecek."
+
+msgid "Receive existing lot"
+msgstr "Mevcut partiye giriş"
+
+msgid "Receive new lot"
+msgstr "Yeni partiye giriş"
+
+msgid "Recent movements"
+msgstr "Son hareketler"
+
+msgid "Recorded at"
+msgstr "Kayıt zamanı"
+
+msgid "Recorded by"
+msgstr "Kaydeden"
+
+msgid "Related lots"
+msgstr "İlgili partiler"
+
+msgid "Remaining in lot"
+msgstr "Partide kalan"
+
+msgid "Review operation"
+msgstr "İşlemi incele"
+
+msgid "Review the operation before confirming."
+msgstr "Onaylamadan önce işlemi inceleyin."
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Search inventory"
+msgstr "Stokta ara"
+
+msgid "Select a lot"
+msgstr "Parti seç"
+
+msgid "Sort by"
+msgstr "Sıralama"
+
+msgid "Stock issue"
+msgstr "Stok çıkışı"
+
+msgid "Stock receipt"
+msgstr "Stok girişi"
+
+msgid "This lot already exists for the selected item."
+msgstr "Seçilen ürün için bu parti zaten var."
+
+msgid "Unclassified"
+msgstr "Sınıflandırılmamış"
+
+msgid "Unknown actor"
+msgstr "Kullanıcı bilinmiyor"
+
+msgid "Confirmation applies to all listed pages."
+msgstr "Onay listelenen tüm sayfaları kapsar."
+
+msgid "Allocation details"
+msgstr "Dağılım ayrıntıları"
+
+msgid "Current record"
+msgstr "Mevcut kayıt"
+
+msgid "Calendar"
+msgstr "Takvim"
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Enter a valid date in the selected calendar (YYYY-MM-DD)."
+msgstr "Seçilen takvimde geçerli bir tarih girin (YYYY-AA-GG)."
+
+msgid "Gregorian"
+msgstr "Miladi"
+
+msgid "Hijri (Umm al-Qura)"
+msgstr "Hicri (Ümmü’l-Kura)"
+
+msgid "Local and Gregorian"
+msgstr "Yerel ve miladi"
+
+msgid "Monitoring"
+msgstr "İzleme"
+
+msgid "Nothing was posted. Check the current balance and review again."
+msgstr "Kayıt yapılmadı. Mevcut bakiyeyi kontrol edip tekrar inceleyin."
+
+msgid "Only lots expiring today or earlier can be disposed of."
+msgstr "Yalnızca süresi bugün veya daha önce dolan partiler imha edilebilir."
+
+msgid "Operations"
+msgstr "İşlemler"
+
+msgid "Outside the local calendar range"
+msgstr "Yerel takvimin tarih aralığı dışında"
+
+msgid "Result"
+msgstr "Sonuç"
+
+msgid "Review"
+msgstr "İnceleme"
+
+msgid "Review the item details before confirming."
+msgstr "Onaylamadan önce ürün ayrıntılarını inceleyin."
+
+msgid "Solar Hijri"
+msgstr "Hicri şemsi"
+
+msgid "The earliest eligible lots are used first. Review the split before confirming."
+msgstr "Önce son kullanma tarihi en yakın olan uygun partiler kullanılır. Onaylamadan önce dağılımı inceleyin."
+
+msgid "Through"
+msgstr "Bitiş tarihi"
+
+msgid "Units expiring today or earlier will be blocked."
+msgstr "Süresi bugün veya daha önce dolan birimler bloke edilecek."

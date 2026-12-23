@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% load i18n stock_display %}
+{% block title %}{% translate "Receipt preview" %} | MediStock{% endblock %}
+{% block content %}
+{% translate "Receipt preview" as heading %}{% translate "Use sample values. Previewing a receipt does not change stock." as description %}{% include "components/page_header.html" %}
+<div class="panel form-panel">
+  {% if preview %}<div class="feedback" role="status" id="receipt-preview" tabindex="-1"><strong>{% translate "Preview ready" %}</strong><p>{% translate "Lot" %} {% include "technical_value.html" with value=preview.lot only %} · {% translate "Quantity" %} {{ preview.quantity|stock_number }} · <bdi>{{ preview.reason }}</bdi></p></div>{% endif %}
+  <form method="post" novalidate>{% csrf_token %}{% include "components/fields.html" %}<button class="primary">{% translate "Preview receipt" %}</button></form>
+</div>
+{% endblock %}

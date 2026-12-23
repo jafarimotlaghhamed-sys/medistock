@@ -1,0 +1,86 @@
+{% extends "base.html" %}{% load i18n l10n stock_display %}
+{% block title %}{{ heading }} | MediStock{% endblock %}
+{% block content %}
+<header class="page-header record-title">
+  <h1>{{ heading }}</h1>
+  {% if day %}<p>{% translate "Business date" %} · {% stock_date day %}</p>{% endif %}
+</header>
+{% if problem %}
+  <p class="feedback error" role="alert" id="form-errors" tabindex="-1">{{ problem }}</p>
+  {% if perms.inventory.view_stockmovement and perms.inventory.view_batch %}<a class="button" href="{% url 'history' %}">{% translate "Movement history" %}</a>{% endif %}
+{% else %}
+  <ol class="stages">
+    <li{% if not ticket and not posted %} aria-current="step"{% endif %}>{% translate "Details" %}</li>
+    <li{% if ticket %} aria-current="step"{% endif %}>{% translate "Review" %}</li>
+    <li{% if posted %} aria-current="step"{% endif %}>{% translate "Result" %}</li>
+  </ol>
+  {% if posted %}<p role="status" class="feedback" tabindex="-1" id="operation-status">{% translate "Operation recorded." %}</p>{% endif %}
+  <div class="workflow">
+    {% if fields %}
+      <section class="panel context">
+        <h2 id="preview-title" tabindex="-1">{% if posted %}{% translate "Result" %}{% else %}{% translate "Provisional preview" %}{% endif %}</h2>
+        {% include "operations/facts.html" with pairs=fields %}
+      </section>
+    {% else %}
+      <form method="post" class="panel entry-form"{% if form_action %} action="{{ form_action }}"{% endif %}>
+        {% csrf_token %}{% include "components/fields.html" %}
+        <button class="primary">{% translate "Review operation" %}{% include "components/icon.html" with name="arrow" only %}</button>
+      </form>
+    {% endif %}
+    <section class="panel context summary-card">
+      <h2>{% include "components/icon.html" with name="layers" only %}
+        {% if allocations %}{% translate "Allocation details" %}{% elif not facts %}{% translate "Operations" %}{% else %}{% translate "Current record" %}{% endif %}
+      </h2>
+      {% if facts %}{% include "operations/facts.html" with pairs=facts %}{% endif %}
+      {% if warning %}<p class="feedback caution">{{ warning }}</p>{% endif %}
+      {% if not fields %}
+        <p class="subtext">
+          {% if op == "issue" %}{% translate "The earliest eligible lots are used first. Review the split before confirming." %}
+          {% elif op == "dispose" %}{% translate "Only lots expiring today or earlier can be disposed of." %}
+          {% elif op == "receive_new" or op == "receive" %}{% translate "Units expiring today or earlier will be blocked." %}
+          {% else %}{% translate "Review the item details before confirming." %}{% endif %}
+        </p>
+      {% endif %}
+      {% if posted and perms.inventory.view_stockmovement and perms.inventory.view_batch %}<a class="button" href="{% url 'history' %}">{% translate "Movement history" %}</a>{% endif %}
+      {% include "operations/actions.html" %}
+    </section>
+  </div>
+  {% if allocations %}
+    <section class="panel allocation">
+      <div class="panel-heading">
+        <h2>{% translate "FEFO allocation" %}</h2>
+        {% if preview_pages > 1 %}
+          <p>{% blocktranslate with number=preview_page|stock_number total=preview_pages|stock_number %}Page {{ number }} of {{ total }}{% endblocktranslate %}
+          {% if ticket %} · {% translate "Confirmation applies to all listed pages." %}{% endif %}</p>
+        {% endif %}
+      </div>
+      <div class="stock-table live-table" role="region" aria-label="{% translate 'FEFO allocation' %}" tabindex="0">
+        <table role="table" aria-label="{% translate 'FEFO allocation' %}">
+          <thead role="rowgroup"><tr role="row">
+            <th scope="col" role="columnheader">{% translate "Lot" %}</th>
+            <th scope="col" role="columnheader">{% translate "Expiry" %}</th>
+            <th scope="col" role="columnheader">{% translate "Quantity" %}</th>
+            <th scope="col" role="columnheader">{% translate "Remaining in lot" %}</th>
+          </tr></thead>
+          <tbody role="rowgroup">{% for lot,expiry,used,left in allocations %}
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="cell-label" aria-hidden="true">{% translate "Lot" %}</span>{% include "technical_value.html" with value=lot only %}</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">{% translate "Expiry" %}</span>{% stock_date expiry %}</td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">{% translate "Quantity" %}</span><strong><bdi dir="ltr">{{ used|stock_number }}</bdi></strong></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">{% translate "Remaining in lot" %}</span><bdi dir="ltr">{{ left|stock_number }}</bdi></td>
+            </tr>
+          {% endfor %}</tbody>
+        </table>
+      </div>
+    </section>
+  {% endif %}
+  {% if ticket %}
+    <form method="post" class="record-actions decision">{% csrf_token %}
+      <input type="hidden" name="ticket" value="{{ ticket }}">
+      {% if prev %}<button name="preview_page" value="{{ prev|unlocalize }}">{% translate "Previous" %}</button>{% endif %}
+      {% if next %}<button name="preview_page" value="{{ next|unlocalize }}">{% translate "Next" %}</button>{% endif %}
+      <button class="primary" name="step" value="confirm">{% include "components/icon.html" with name="check" only %}{% translate "Confirm operation" %}</button>
+    </form>
+  {% endif %}
+{% endif %}
+{% endblock %}

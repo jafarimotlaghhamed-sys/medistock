@@ -246,6 +246,7 @@ credentials*.json
 /.aws/
 
 # Private working notes and local tooling
+/design-references/
 /CODEX_REPORT.md
 /TECHNICAL_AUDIT.md
 /PROJECT_CONTEXT.md

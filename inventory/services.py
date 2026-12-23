@@ -51,6 +51,11 @@ def permitted(permission):
     return decorate
 
 
+def is_sqlite_busy(error):
+    code = getattr(error.__cause__, "sqlite_errorcode", 0)
+    return code & 0xff in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_LOCKED)
+
+
 def inventory_write(operation):
     @wraps(operation)
     def run(*args, **kwargs):
@@ -64,8 +69,7 @@ def inventory_write(operation):
                 raise InventoryConflict("Duplicate inventory identifier.") from error
             raise
         except OperationalError as error:
-            code = getattr(error.__cause__, "sqlite_errorcode", 0)
-            if code & 0xff in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_LOCKED):
+            if is_sqlite_busy(error):
                 raise InventoryBusy("Inventory is busy. Retry the transaction.") from error
             raise
     return run
@@ -157,34 +161,49 @@ def stock_out(batch_id, quantity, reason, *, actor):
 
 
 @permitted("dispose_stock")
-def dispose_expired_batch(batch_id, quantity, reason, *, actor):
+def dispose_expired_batch(batch_id, quantity, reason, *, actor, expected_day=None):
     reason = "DISPOSAL: " + _stock_inputs(quantity, reason)
-    _withdraw(Batch.objects.filter(expiration_date__lte=business_date()), batch_id, quantity, reason, Kind.DISPOSAL, actor)
+    day = business_date()
+    if expected_day is not None and expected_day != day:
+        raise ValueError("Business date changed.")
+    _withdraw(Batch.objects.filter(expiration_date__lte=day), batch_id, quantity, reason, Kind.DISPOSAL, actor)
 
 
-@permitted("issue_stock")
-def stock_out_fefo(item_id, quantity, reason, *, actor):
-    reason = _stock_inputs(quantity, reason)
-    eligible = Batch.objects.filter(item_id=required_text(item_id, "item_id"), expiration_date__gt=business_date(), quantity__gt=0)
-    candidates = eligible.select_for_update().order_by("expiration_date", "pk")
-    allocations = []
+def fefo_plan(item_id, quantity, today):
+    """Yield proposed slices in bounded pages, on the caller's snapshot."""
+    eligible = Batch.objects.filter(item_id=required_text(item_id, "item_id"), expiration_date__gt=today, quantity__gt=0)
+    if type(quantity) is not int or not 1 <= quantity <= MAX_QUANTITY:
+        raise ValueError("Invalid issue quantity.")
+    candidates = eligible.order_by("expiration_date", "pk")
     remaining = quantity
     while remaining:
-        page = list(candidates.values_list("expiration_date", "pk", "quantity")[:128])
-        for expiry, batch_id, balance in page:
+        page = list(candidates.values_list("expiration_date", "pk", "quantity", "lot_number")[:128])
+        for expiry, batch_id, balance, lot in page:
             used = min(remaining, balance)
-            allocations.append((batch_id, used))
+            yield batch_id, lot, expiry, balance, used
             remaining -= used
             if not remaining:
                 break
         if remaining:
             if len(page) < 128:
                 raise ValueError("Insufficient valid stock.")
-            candidates = eligible.select_for_update().filter(
+            candidates = eligible.filter(
                 Q(expiration_date__gt=expiry) | Q(expiration_date=expiry, pk__gt=batch_id)
             ).order_by("expiration_date", "pk")
-    for batch_id, used in allocations:
+
+
+@permitted("issue_stock")
+def stock_out_fefo(item_id, quantity, reason, *, actor, expected_day=None, collect=True):
+    reason = _stock_inputs(quantity, reason)
+    day = business_date()
+    if expected_day is not None and expected_day != day:
+        raise ValueError("Business date changed.")
+    eligible = Batch.objects.filter(item_id=item_id, expiration_date__gt=day)
+    allocations = []
+    for batch_id, lot, expiry, balance, used in fefo_plan(item_id, quantity, day):
         _withdraw(eligible, batch_id, used, reason, Kind.ISSUE, actor)
+        if collect:
+            allocations.append((batch_id, used))
     return allocations
 
 
@@ -211,8 +230,8 @@ def reconciliation_errors():
     return errors
 
 
-def inventory_summary():
-    today = business_date()
+def inventory_summary(today=None):
+    today = today or business_date()
     return CatalogItem.objects.annotate(
         total_stock=StockSum("batches__quantity", default=0),
         available_stock=StockSum("batches__quantity", filter=Q(batches__expiration_date__gt=today), default=0),
@@ -220,14 +239,14 @@ def inventory_summary():
     ).order_by("name", "pk")
 
 
-def low_stock_alerts():
-    return inventory_summary().filter(available_stock__lte=F("min_stock"))
+def low_stock_alerts(today=None):
+    return inventory_summary(today).filter(available_stock__lte=F("min_stock"))
 
 
-def expiration_alerts(days=30):
+def expiration_alerts(days=30, *, today=None):
     if type(days) is not int or days < 0:
         raise ValueError("Days must be a non-negative integer.")
-    today = business_date()
+    today = today or business_date()
     if days > (date.max - today).days:
         raise ValueError("Alert interval exceeds the supported date range.")
     cutoff = today + timedelta(days=days)

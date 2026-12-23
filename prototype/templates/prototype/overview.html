@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% load i18n stock_display %}
+{% block title %}{% translate "Inventory overview" %} | MediStock{% endblock %}
+{% block content %}
+<header class="hero overview-hero"><h1>{% translate "Inventory overview" %}</h1><p>{% include "components/icon.html" with name="calendar" only %}{% translate "Sample business date" %} · {% stock_date day %}</p></header>
+<dl class="metrics">
+  {% translate "Available units" as label %}{% include "components/metric.html" with value=available icon="check" %}
+  {% translate "Blocked units" as label %}{% include "components/metric.html" with value=blocked icon="clock" tone="amber" %}
+  {% translate "Tracked lots" as label %}{% include "components/metric.html" with value=lot_count icon="layers" %}
+</dl>
+<section class="panel">
+  <div class="panel-heading"><h2 id="lots-title">{% translate "Lot overview" %}</h2><a href="{% url 'demo_inventory' %}">{% translate "View all lots" %}</a></div>
+  {% include "prototype/lots.html" %}
+</section>
+{% endblock %}

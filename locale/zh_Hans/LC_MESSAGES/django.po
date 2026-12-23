@@ -1,0 +1,476 @@
+msgid ""
+msgstr ""
+"Language: zh-hans\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Apply language"
+msgstr "应用语言"
+
+msgid "Sign in"
+msgstr "登录"
+
+msgid "Account home"
+msgstr "账户首页"
+
+msgid "Signed in as"
+msgstr "当前用户"
+
+msgid "Sign out"
+msgstr "退出登录"
+
+msgid "Inventory summary"
+msgstr "库存汇总"
+
+msgid "Item ID"
+msgstr "物品编号"
+
+msgid "Item name"
+msgstr "物品名称"
+
+msgid "Total"
+msgstr "总量"
+
+msgid "Available"
+msgstr "可用"
+
+msgid "Blocked"
+msgstr "已冻结"
+
+msgid "No catalog items."
+msgstr "目录中暂无物品。"
+
+msgid "Workspace"
+msgstr "工作区"
+
+msgid "Synthetic demo"
+msgstr "模拟数据演示"
+
+msgid "Preferences"
+msgstr "偏好设置"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "System"
+msgstr "跟随系统"
+
+msgid "Light"
+msgstr "浅色"
+
+msgid "Dark"
+msgstr "深色"
+
+msgid "Skip to content"
+msgstr "跳至正文"
+
+msgid "Toggle navigation"
+msgstr "展开或收起导航"
+
+msgid "Quick navigation"
+msgstr "快速导航"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Inventory"
+msgstr "库存"
+
+msgid "Receipt preview"
+msgstr "入库预览"
+
+msgid "Check the form below."
+msgstr "请检查下方表单。"
+
+msgid "This account cannot view the inventory summary."
+msgstr "此账户无权查看库存汇总。"
+
+msgid "Examination gloves"
+msgstr "检查手套"
+
+msgid "Sterile gauze"
+msgstr "无菌纱布"
+
+msgid "Surgical masks"
+msgstr "外科口罩"
+
+msgid "Alcohol wipes"
+msgstr "酒精棉片"
+
+msgid "Medical tape"
+msgstr "医用胶带"
+
+msgid "Cotton swabs"
+msgstr "棉签"
+
+msgid "Lot"
+msgstr "批号"
+
+msgid "Quantity"
+msgstr "数量"
+
+msgid "Reason"
+msgstr "原因"
+
+msgid "Inventory overview"
+msgstr "库存概览"
+
+msgid "Sample business date"
+msgstr "示例业务日期"
+
+msgid "Available units"
+msgstr "可用数量"
+
+msgid "Blocked units"
+msgstr "冻结数量"
+
+msgid "Tracked lots"
+msgstr "登记批次数"
+
+msgid "Lot overview"
+msgstr "批次概览"
+
+msgid "View all lots"
+msgstr "查看全部批次"
+
+msgid "Batch register"
+msgstr "批次台账"
+
+msgid "Expiry"
+msgstr "有效期至"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Pagination"
+msgstr "分页"
+
+msgid "Previous"
+msgstr "上一页"
+
+msgid "Next"
+msgstr "下一页"
+
+msgid "Page %(number)s of %(total)s"
+msgstr "第 %(number)s 页，共 %(total)s 页"
+
+msgid "Use sample values. Previewing a receipt does not change stock."
+msgstr "请使用示例数据。预览入库不会更改库存。"
+
+msgid "Preview ready"
+msgstr "预览已生成"
+
+msgid "Preview receipt"
+msgstr "预览入库"
+
+msgid "Return to workspace"
+msgstr "返回工作区"
+
+msgid "Invalid request"
+msgstr "请求无效"
+
+msgid "Access denied"
+msgstr "拒绝访问"
+
+msgid "Page not found"
+msgstr "找不到页面"
+
+msgid "Service unavailable"
+msgstr "服务不可用"
+
+msgid "Form verification failed"
+msgstr "表单验证失败"
+
+msgid "Medical inventory management"
+msgstr "医疗物资库存管理"
+
+msgid "Show password"
+msgstr "显示密码"
+
+msgid "Above minimum"
+msgstr "高于最低库存"
+
+msgid "All"
+msgstr "全部"
+
+msgid "An item with lots cannot be deleted."
+msgstr "无法删除已有批次的物品。"
+
+msgid "Apply"
+msgstr "应用"
+
+msgid "Available after issue"
+msgstr "出库后可用数量"
+
+msgid "Batch ID"
+msgstr "批次编号"
+
+msgid "Business date"
+msgstr "业务日期"
+
+msgid "Catalog"
+msgstr "物品目录"
+
+msgid "Category"
+msgstr "类别"
+
+msgid "Confirm operation"
+msgstr "确认操作"
+
+msgid "Confirmation expired or already used. Check history before starting again."
+msgstr "确认已过期或已使用。重新操作前请先查看历史记录。"
+
+msgid "Create item"
+msgstr "新增物品"
+
+msgid "Current balance"
+msgstr "当前库存"
+
+msgid "Delete item"
+msgstr "删除物品"
+
+msgid "Depleted"
+msgstr "已用尽"
+
+msgid "Direction"
+msgstr "方向"
+
+msgid "Disposal"
+msgstr "报废"
+
+msgid "Edit item"
+msgstr "编辑物品"
+
+msgid "Expiration alerts"
+msgstr "效期预警"
+
+msgid "Expired"
+msgstr "已过期"
+
+msgid "Expired units"
+msgstr "已过期数量"
+
+msgid "Expires today"
+msgstr "今日到期"
+
+msgid "Units expiring today"
+msgstr "今日到期数量"
+
+msgid "Units expiring in the next 30 days"
+msgstr "未来 30 天内到期数量"
+
+msgid "FEFO allocation"
+msgstr "按近效期优先分配（FEFO）"
+
+msgid "Filter"
+msgstr "筛选"
+
+msgid "Inbound"
+msgstr "入库"
+
+msgid "Insufficient available stock."
+msgstr "可用库存不足。"
+
+msgid "Invalid preview page."
+msgstr "预览页无效。"
+
+msgid "Inventory changed. Review a new preview."
+msgstr "库存已变化，请重新预览并核对。"
+
+msgid "Inventory is busy. Review the current state before trying again."
+msgstr "库存正在更新，请核对当前状态后重试。"
+
+msgid "Item ID already exists."
+msgstr "物品编号已存在。"
+
+msgid "Item not found."
+msgstr "找不到物品。"
+
+msgid "Lot is ineligible or its balance is insufficient."
+msgstr "批次不符合条件或库存不足。"
+
+msgid "Lot not found."
+msgstr "找不到批次。"
+
+msgid "Low stock"
+msgstr "库存不足"
+
+msgid "Low-stock alerts"
+msgstr "低库存预警"
+
+msgid "Low-stock items"
+msgstr "库存不足的物品"
+
+msgid "Minimum"
+msgstr "最低库存"
+
+msgid "Movement ID"
+msgstr "流水编号"
+
+msgid "Movement details"
+msgstr "流水详情"
+
+msgid "Movement history"
+msgstr "库存流水"
+
+msgid "Movement kind"
+msgstr "流水类型"
+
+msgid "Newest first"
+msgstr "最新优先"
+
+msgid "Next 30 days"
+msgstr "未来 30 天"
+
+msgid "No matching records."
+msgstr "没有匹配的记录。"
+
+msgid "Oldest first"
+msgstr "最早优先"
+
+msgid "Opening balance"
+msgstr "期初库存"
+
+msgid "Operation recorded."
+msgstr "操作已记录。"
+
+msgid "Outbound"
+msgstr "出库"
+
+msgid "Outcome unconfirmed. Check inventory and history before any new operation."
+msgstr "结果尚未确认。进行新操作前，请核对库存和历史记录。"
+
+msgid "Positive balances due through the next 30 days, including overdue lots."
+msgstr "显示仍有库存且已过期或未来 30 天内到期的批次。"
+
+msgid "Provisional preview"
+msgstr "临时预览"
+
+msgid "Quantity exceeds lot capacity."
+msgstr "数量超出批次容量。"
+
+msgid "Receipt is allowed. These units will be blocked."
+msgstr "允许入库，这些物品将被冻结。"
+
+msgid "Receive existing lot"
+msgstr "已有批次入库"
+
+msgid "Receive new lot"
+msgstr "新批次入库"
+
+msgid "Recent movements"
+msgstr "近期流水"
+
+msgid "Recorded at"
+msgstr "记录时间"
+
+msgid "Recorded by"
+msgstr "记录人"
+
+msgid "Related lots"
+msgstr "相关批次"
+
+msgid "Remaining in lot"
+msgstr "批次剩余数量"
+
+msgid "Review operation"
+msgstr "核对操作"
+
+msgid "Review the operation before confirming."
+msgstr "确认前请先核对操作。"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Search inventory"
+msgstr "搜索库存"
+
+msgid "Select a lot"
+msgstr "选择批次"
+
+msgid "Sort by"
+msgstr "排序方式"
+
+msgid "Stock issue"
+msgstr "库存出库"
+
+msgid "Stock receipt"
+msgstr "库存入库"
+
+msgid "This lot already exists for the selected item."
+msgstr "所选物品已有此批号。"
+
+msgid "Unclassified"
+msgstr "未分类"
+
+msgid "Unknown actor"
+msgstr "操作人未知"
+
+msgid "Confirmation applies to all listed pages."
+msgstr "确认将应用于所列全部页面。"
+
+msgid "Allocation details"
+msgstr "分配详情"
+
+msgid "Current record"
+msgstr "当前记录"
+
+msgid "Calendar"
+msgstr "日历"
+
+msgid "Details"
+msgstr "详情"
+
+msgid "Enter a valid date in the selected calendar (YYYY-MM-DD)."
+msgstr "请输入所选日历中的有效日期（YYYY-MM-DD）。"
+
+msgid "Gregorian"
+msgstr "公历"
+
+msgid "Hijri (Umm al-Qura)"
+msgstr "伊斯兰历（乌姆古拉历）"
+
+msgid "Local and Gregorian"
+msgstr "本地历法和公历"
+
+msgid "Monitoring"
+msgstr "监测"
+
+msgid "Nothing was posted. Check the current balance and review again."
+msgstr "未写入任何记录。请核对当前库存并重新预览。"
+
+msgid "Only lots expiring today or earlier can be disposed of."
+msgstr "仅允许报废今天到期或已经过期的批次。"
+
+msgid "Operations"
+msgstr "库存操作"
+
+msgid "Outside the local calendar range"
+msgstr "超出本地历法的适用范围"
+
+msgid "Result"
+msgstr "结果"
+
+msgid "Review"
+msgstr "核对"
+
+msgid "Review the item details before confirming."
+msgstr "确认前请核对物品详情。"
+
+msgid "Solar Hijri"
+msgstr "太阳回历"
+
+msgid "The earliest eligible lots are used first. Review the split before confirming."
+msgstr "优先使用符合条件且最早到期的批次。确认前请核对分配情况。"
+
+msgid "Through"
+msgstr "截至"
+
+msgid "Units expiring today or earlier will be blocked."
+msgstr "今天到期或已经过期的物品将被冻结。"

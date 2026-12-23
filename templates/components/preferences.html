@@ -1,0 +1,24 @@
+{% load i18n %}
+<details class="preferences">
+  <summary>{% include "components/icon.html" with name="adjust" only %}<span>{% translate "Preferences" %}</span></summary>
+  <div class="popover panel">
+    <form method="post" action="{% url 'set_language' %}">
+      {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}">
+      <label for="language">{% translate "Language" %}</label>
+      <select name="language" id="language">{% get_available_languages as languages %}{% for code, name in languages %}<option lang="{{ code }}" value="{{ code }}"{% if code == language %} selected{% endif %}>{{ name }}</option>{% endfor %}</select>
+      {% if rtl %}
+      <label for="display-calendar">{% translate "Calendar" %}</label>
+      <select id="display-calendar" name="display_calendar">
+        <option value="auto">{% translate "Local and Gregorian" %}</option>
+        <option value="gregorian"{% if request.COOKIES.medistock_calendar == "gregorian" %} selected{% endif %}>{% translate "Gregorian" %}</option>
+      </select>
+      <button class="secondary">{% translate "Apply" %}</button>
+      {% else %}<button class="secondary">{% translate "Apply language" %}</button>{% endif %}
+    </form>
+    <fieldset id="theme-options" hidden><legend>{% translate "Appearance" %}</legend>
+      <label><input type="radio" name="theme" value="system" checked> {% translate "System" %}</label>
+      <label><input type="radio" name="theme" value="light"> {% translate "Light" %}</label>
+      <label><input type="radio" name="theme" value="dark"> {% translate "Dark" %}</label>
+    </fieldset>
+  </div>
+</details>

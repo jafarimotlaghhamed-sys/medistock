@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% load i18n stock_display %}
+{% block title %}{{ heading }} | MediStock{% endblock %}
+{% block content %}
+<header class="page-header record-title">
+  <h1>{% if request.resolver_match.url_name == "batch" %}{% include "technical_value.html" with value=heading only %}{% else %}<bdi>{{ heading }}</bdi>{% endif %}</h1>
+  {% if day %}<p>{% translate "Business date" %} · {% stock_date day %}</p>{% endif %}
+</header>
+<div class="workflow detail-grid">
+  <section class="panel context">
+    <h2>{% include "components/icon.html" with name="box" only %}{% translate "Current record" %}</h2>
+    {% include "operations/facts.html" with pairs=identity %}
+  </section>
+  <section class="panel context">
+    <h2>{% if day %}{% translate "Inventory" %}{% else %}{% translate "Movement details" %}{% endif %}</h2>
+    {% include "operations/facts.html" with pairs=fields %}
+  </section>
+</div>
+{% include "operations/actions.html" %}
+{% endblock %}

@@ -1,0 +1,476 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Apply language"
+msgstr "تطبيق اللغة"
+
+msgid "Sign in"
+msgstr "تسجيل الدخول"
+
+msgid "Account home"
+msgstr "الصفحة الرئيسية للحساب"
+
+msgid "Signed in as"
+msgstr "تم تسجيل الدخول باسم"
+
+msgid "Sign out"
+msgstr "تسجيل الخروج"
+
+msgid "Inventory summary"
+msgstr "ملخص المخزون"
+
+msgid "Item ID"
+msgstr "معرّف الصنف"
+
+msgid "Item name"
+msgstr "اسم الصنف"
+
+msgid "Total"
+msgstr "الإجمالي"
+
+msgid "Available"
+msgstr "متاح"
+
+msgid "Blocked"
+msgstr "محظور الصرف"
+
+msgid "No catalog items."
+msgstr "لا توجد أصناف في الدليل."
+
+msgid "Workspace"
+msgstr "مساحة العمل"
+
+msgid "Synthetic demo"
+msgstr "عرض ببيانات افتراضية"
+
+msgid "Preferences"
+msgstr "التفضيلات"
+
+msgid "Appearance"
+msgstr "المظهر"
+
+msgid "System"
+msgstr "حسب النظام"
+
+msgid "Light"
+msgstr "فاتح"
+
+msgid "Dark"
+msgstr "داكن"
+
+msgid "Skip to content"
+msgstr "الانتقال إلى المحتوى"
+
+msgid "Toggle navigation"
+msgstr "إظهار التنقل أو إخفاؤه"
+
+msgid "Quick navigation"
+msgstr "التنقل السريع"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Overview"
+msgstr "نظرة عامة"
+
+msgid "Inventory"
+msgstr "المخزون"
+
+msgid "Receipt preview"
+msgstr "معاينة الاستلام"
+
+msgid "Check the form below."
+msgstr "راجع النموذج أدناه."
+
+msgid "This account cannot view the inventory summary."
+msgstr "لا يملك هذا الحساب صلاحية عرض ملخص المخزون."
+
+msgid "Examination gloves"
+msgstr "قفازات فحص"
+
+msgid "Sterile gauze"
+msgstr "شاش معقّم"
+
+msgid "Surgical masks"
+msgstr "كمامات جراحية"
+
+msgid "Alcohol wipes"
+msgstr "مسحات كحولية"
+
+msgid "Medical tape"
+msgstr "شريط لاصق طبي"
+
+msgid "Cotton swabs"
+msgstr "أعواد قطنية"
+
+msgid "Lot"
+msgstr "رقم التشغيلة"
+
+msgid "Quantity"
+msgstr "الكمية"
+
+msgid "Reason"
+msgstr "السبب"
+
+msgid "Inventory overview"
+msgstr "نظرة عامة على المخزون"
+
+msgid "Sample business date"
+msgstr "تاريخ عمل تجريبي"
+
+msgid "Available units"
+msgstr "الوحدات المتاحة"
+
+msgid "Blocked units"
+msgstr "الوحدات المحظور صرفها"
+
+msgid "Tracked lots"
+msgstr "التشغيلات المسجّلة"
+
+msgid "Lot overview"
+msgstr "ملخص التشغيلات"
+
+msgid "View all lots"
+msgstr "عرض جميع التشغيلات"
+
+msgid "Batch register"
+msgstr "سجل التشغيلات"
+
+msgid "Expiry"
+msgstr "تاريخ انتهاء الصلاحية"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Pagination"
+msgstr "التنقل بين الصفحات"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Page %(number)s of %(total)s"
+msgstr "الصفحة %(number)s من %(total)s"
+
+msgid "Use sample values. Previewing a receipt does not change stock."
+msgstr "استخدم بيانات افتراضية. لا تغيّر معاينة الاستلام المخزون."
+
+msgid "Preview ready"
+msgstr "المعاينة جاهزة"
+
+msgid "Preview receipt"
+msgstr "معاينة الاستلام"
+
+msgid "Return to workspace"
+msgstr "العودة إلى مساحة العمل"
+
+msgid "Invalid request"
+msgstr "طلب غير صالح"
+
+msgid "Access denied"
+msgstr "الوصول مرفوض"
+
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
+msgid "Service unavailable"
+msgstr "الخدمة غير متاحة"
+
+msgid "Form verification failed"
+msgstr "تعذّر التحقق من النموذج"
+
+msgid "Medical inventory management"
+msgstr "إدارة المخزون الطبي"
+
+msgid "Show password"
+msgstr "إظهار كلمة المرور"
+
+msgid "Above minimum"
+msgstr "فوق الحد الأدنى"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "An item with lots cannot be deleted."
+msgstr "لا يمكن حذف صنف له تشغيلات."
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Available after issue"
+msgstr "المتاح بعد الصرف"
+
+msgid "Batch ID"
+msgstr "معرّف التشغيلة"
+
+msgid "Business date"
+msgstr "تاريخ العمل"
+
+msgid "Catalog"
+msgstr "دليل الأصناف"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Confirm operation"
+msgstr "تأكيد العملية"
+
+msgid "Confirmation expired or already used. Check history before starting again."
+msgstr "انتهت صلاحية التأكيد أو سبق استخدامه. راجع السجل قبل البدء من جديد."
+
+msgid "Create item"
+msgstr "إضافة صنف"
+
+msgid "Current balance"
+msgstr "الرصيد الحالي"
+
+msgid "Delete item"
+msgstr "حذف الصنف"
+
+msgid "Depleted"
+msgstr "نفد المخزون"
+
+msgid "Direction"
+msgstr "الاتجاه"
+
+msgid "Disposal"
+msgstr "الإتلاف"
+
+msgid "Edit item"
+msgstr "تعديل الصنف"
+
+msgid "Expiration alerts"
+msgstr "تنبيهات انتهاء الصلاحية"
+
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgid "Expired units"
+msgstr "الوحدات منتهية الصلاحية"
+
+msgid "Expires today"
+msgstr "تنتهي الصلاحية اليوم"
+
+msgid "Units expiring today"
+msgstr "الوحدات التي تنتهي صلاحيتها اليوم"
+
+msgid "Units expiring in the next 30 days"
+msgstr "الوحدات التي تنتهي صلاحيتها خلال ٣٠ يومًا"
+
+msgid "FEFO allocation"
+msgstr "توزيع الصرف حسب أقرب انتهاء للصلاحية (FEFO)"
+
+msgid "Filter"
+msgstr "تصفية"
+
+msgid "Inbound"
+msgstr "وارد"
+
+msgid "Insufficient available stock."
+msgstr "المخزون المتاح غير كافٍ."
+
+msgid "Invalid preview page."
+msgstr "صفحة المعاينة غير صالحة."
+
+msgid "Inventory changed. Review a new preview."
+msgstr "تغيّر المخزون. راجع معاينة جديدة."
+
+msgid "Inventory is busy. Review the current state before trying again."
+msgstr "المخزون قيد التحديث. راجع الحالة الحالية قبل المحاولة مجددًا."
+
+msgid "Item ID already exists."
+msgstr "معرّف الصنف مستخدم بالفعل."
+
+msgid "Item not found."
+msgstr "الصنف غير موجود."
+
+msgid "Lot is ineligible or its balance is insufficient."
+msgstr "التشغيلة غير مؤهلة أو رصيدها غير كافٍ."
+
+msgid "Lot not found."
+msgstr "التشغيلة غير موجودة."
+
+msgid "Low stock"
+msgstr "مخزون منخفض"
+
+msgid "Low-stock alerts"
+msgstr "تنبيهات انخفاض المخزون"
+
+msgid "Low-stock items"
+msgstr "أصناف ذات مخزون منخفض"
+
+msgid "Minimum"
+msgstr "الحد الأدنى"
+
+msgid "Movement ID"
+msgstr "معرّف الحركة"
+
+msgid "Movement details"
+msgstr "تفاصيل الحركة"
+
+msgid "Movement history"
+msgstr "سجل الحركات"
+
+msgid "Movement kind"
+msgstr "نوع الحركة"
+
+msgid "Newest first"
+msgstr "الأحدث أولًا"
+
+msgid "Next 30 days"
+msgstr "خلال ٣٠ يومًا"
+
+msgid "No matching records."
+msgstr "لا توجد سجلات مطابقة."
+
+msgid "Oldest first"
+msgstr "الأقدم أولًا"
+
+msgid "Opening balance"
+msgstr "الرصيد الافتتاحي"
+
+msgid "Operation recorded."
+msgstr "سُجّلت العملية."
+
+msgid "Outbound"
+msgstr "صادر"
+
+msgid "Outcome unconfirmed. Check inventory and history before any new operation."
+msgstr "لم تتأكد نتيجة العملية. تحقّق من المخزون والسجل قبل إجراء أي عملية جديدة."
+
+msgid "Positive balances due through the next 30 days, including overdue lots."
+msgstr "تشغيلات لها رصيد وتنتهي صلاحيتها خلال ٣٠ يومًا، بما فيها التشغيلات منتهية الصلاحية."
+
+msgid "Provisional preview"
+msgstr "معاينة أولية"
+
+msgid "Quantity exceeds lot capacity."
+msgstr "الكمية تتجاوز سعة التشغيلة."
+
+msgid "Receipt is allowed. These units will be blocked."
+msgstr "الاستلام مسموح. سيُحظر صرف هذه الوحدات."
+
+msgid "Receive existing lot"
+msgstr "استلام تشغيلة موجودة"
+
+msgid "Receive new lot"
+msgstr "استلام تشغيلة جديدة"
+
+msgid "Recent movements"
+msgstr "الحركات الأخيرة"
+
+msgid "Recorded at"
+msgstr "وقت التسجيل"
+
+msgid "Recorded by"
+msgstr "سجّلها"
+
+msgid "Related lots"
+msgstr "التشغيلات المرتبطة"
+
+msgid "Remaining in lot"
+msgstr "المتبقي في التشغيلة"
+
+msgid "Review operation"
+msgstr "مراجعة العملية"
+
+msgid "Review the operation before confirming."
+msgstr "راجع العملية قبل التأكيد."
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Search inventory"
+msgstr "البحث في المخزون"
+
+msgid "Select a lot"
+msgstr "اختيار تشغيلة"
+
+msgid "Sort by"
+msgstr "ترتيب حسب"
+
+msgid "Stock issue"
+msgstr "صرف المخزون"
+
+msgid "Stock receipt"
+msgstr "استلام المخزون"
+
+msgid "This lot already exists for the selected item."
+msgstr "هذه التشغيلة موجودة بالفعل للصنف المحدد."
+
+msgid "Unclassified"
+msgstr "غير مصنّف"
+
+msgid "Unknown actor"
+msgstr "المستخدم غير معروف"
+
+msgid "Confirmation applies to all listed pages."
+msgstr "يشمل التأكيد جميع الصفحات المعروضة."
+
+msgid "Allocation details"
+msgstr "تفاصيل التوزيع"
+
+msgid "Current record"
+msgstr "السجل الحالي"
+
+msgid "Calendar"
+msgstr "التقويم"
+
+msgid "Details"
+msgstr "التفاصيل"
+
+msgid "Enter a valid date in the selected calendar (YYYY-MM-DD)."
+msgstr "أدخل تاريخًا صالحًا بالتقويم المحدد (YYYY-MM-DD)."
+
+msgid "Gregorian"
+msgstr "ميلادي"
+
+msgid "Hijri (Umm al-Qura)"
+msgstr "هجري (أم القرى)"
+
+msgid "Local and Gregorian"
+msgstr "المحلي والميلادي"
+
+msgid "Monitoring"
+msgstr "المتابعة"
+
+msgid "Nothing was posted. Check the current balance and review again."
+msgstr "لم تُسجّل أي عملية. تحقّق من الرصيد الحالي وأعد المراجعة."
+
+msgid "Only lots expiring today or earlier can be disposed of."
+msgstr "يمكن إتلاف التشغيلات التي تنتهي صلاحيتها اليوم أو انتهت سابقًا فقط."
+
+msgid "Operations"
+msgstr "العمليات"
+
+msgid "Outside the local calendar range"
+msgstr "التاريخ خارج نطاق التقويم المحلي"
+
+msgid "Result"
+msgstr "النتيجة"
+
+msgid "Review"
+msgstr "المراجعة"
+
+msgid "Review the item details before confirming."
+msgstr "راجع تفاصيل الصنف قبل التأكيد."
+
+msgid "Solar Hijri"
+msgstr "هجري شمسي"
+
+msgid "The earliest eligible lots are used first. Review the split before confirming."
+msgstr "تُصرف التشغيلات المؤهلة الأقرب انتهاءً أولًا. راجع التوزيع قبل التأكيد."
+
+msgid "Through"
+msgstr "حتى"
+
+msgid "Units expiring today or earlier will be blocked."
+msgstr "سيُحظر صرف الوحدات التي تنتهي صلاحيتها اليوم أو انتهت سابقًا."
